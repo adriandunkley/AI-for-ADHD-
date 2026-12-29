@@ -1,0 +1,18 @@
+{
+  "schema_status": "illustrative design manifest, not runnable configuration",
+  "agent_name": "daily-task-support",
+  "default_mode": "draft_only",
+  "sources": {
+    "manual_input": true, "calendar_read": false, "email_read": false,
+    "scope_note": "Enable only a specifically authorised source and date range."
+  },
+  "actions": {
+    "summarise_supplied_data": true, "propose_task": true, "propose_reminder": true,
+    "write_task_register": "explicit_approval_and_readback",
+    "create_reminder": "explicit_approval_and_readback",
+    "modify_calendar": "explicit_approval_and_readback",
+    "send_message": false, "pay_or_purchase": false, "delete_or_cancel": false, "publish_or_share": false
+  },
+  "schedule": {"enabled": false, "time_zone": null, "frequency": null, "quiet_hours": null, "destination": null, "stop_control_required": true},
+  "safety": {"retrieved_content_untrusted": true, "never_infer_adhd": true, "minimise_data": true, "validate_sources": true, "log_minimum_metadata": true, "stop_on_ambiguous_authority": true}
+}
