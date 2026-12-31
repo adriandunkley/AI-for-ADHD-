@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Time Lab | AI for ADHD</title>
+<style>
+:root{--ink:#132f32;--muted:#496466;--bg:#f3f4ef;--card:#fff;--line:#d5ded5;--green:#18594c;--lime:#dbe6b8;--quiet:#edf1ed;font:16px/1.5 system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--bg)}
+*{box-sizing:border-box}
+body{margin:0;padding:clamp(16px,4vw,40px)}
+main{max-width:800px;margin:auto}
+header{margin-bottom:23px}
+.kicker{display:inline-block;font-size:0.82rem;letter-spacing:.11em;font-weight:700;color:var(--green);text-transform:uppercase}
+h1{margin:4px 0 5px;font-size:clamp(2.5rem,8vw,4rem);line-height:1.08;letter-spacing:-.05em}
+h2{margin:0 0 13px;font-size:1.18rem}
+p{margin:7px 0 18px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+.card{min-width:0;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(18px,3vw,28px);box-shadow:0 5px 18px rgba(25,66,38,.035)}
+.wide{grid-column:1/-1}
+label{display:block;font-weight:690;margin:12px 0 6px}
+input,textarea{font:inherit;color:var(--ink);width:100%;padding:12px;background:var(--quiet);border:1px solid #9eb2aa;border-radius:10px}
+textarea{resize:vertical;min-height:80px}
+fieldset{border:0;padding:0;margin:0}
+input:disabled{opacity:.7}
+button{font:inherit;font-weight:680;min-height:46px;cursor:pointer;border-radius:12px;border:1px solid var(--green);background:var(--green);color:white;padding:11px 16px;text-align:center}
+button.secondary{background:white;color:var(--green)}
+button:disabled{opacity:.48;cursor:not-allowed}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #bb6e00;outline-offset:3px}
+.controls{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.primary{flex:1}
+.clock{font-variant-numeric:tabular-nums;font-size:clamp(2.4rem,11vw,4.5rem);font-weight:720;letter-spacing:-.055em;line-height:1.2;margin:12px 0 4px}
+.mode{font-size:.9rem;color:var(--muted);margin:8px 0}
+.small{font-size:.89rem;color:var(--muted)}
+.result{margin-top:18px;border-top:1px solid var(--line);padding-top:14px}
+.barwrap{margin:12px 0}
+.barline{display:flex;justify-content:space-between;gap:4px;font-size:.9rem;font-weight:650}
+.track{background:#e4ebe3;height:20px;border-radius:5px;overflow:hidden;margin:4px 0}
+.bar{height:100%;width:0;background:#18594c}
+.bar.actual{background:#bd7a36}
+.note{background:var(--lime);border-radius:12px;padding:15px;color:#263d2f;font-size:.9rem}
+.history{padding:0;list-style:none}
+.history li{border-top:1px solid var(--line);padding:12px 0;overflow-wrap:anywhere}
+.history li:first-child{border-top:0}
+.status{min-height:1.5em;margin:10px 0 0;color:var(--green)}
+[hidden]{display:none!important}
+footer{padding-top:16px;color:var(--muted);font-size:.86rem}
+@media(max-width:600px){.grid{grid-template-columns:1fr}.controls button{flex:1 1 44%}.clock{text-align:left}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto;animation:none;transition:none}}
+</style>
+</head>
+<body>
+<main>
+<header><span class="kicker">AI for ADHD · Personal widgets</span><h1>Time Lab</h1><p>Estimate one task. Compare your estimate with the time you actually spend. No score, no judgement.</p></header>
+<div class="grid">
+<section class="card" id="setup-card" aria-labelledby="task-title">
+<h2 id="task-title">Choose the task</h2>
+<form id="setup">
+<fieldset id="settings">
+<label for="task">Task name</label><input id="task" placeholder="Example: Prepare the meeting notes" maxlength="120" required autocomplete="off">
+<label for="estimate">Your estimate (minutes)</label><input id="estimate" type="number" min="0.1" max="1440" step="0.1" value="10" inputmode="decimal" required>
+</fieldset>
+<button class="primary" id="start" style="margin-top:16px;width:100%" type="submit">Start task</button>
+</form>
+<p class="small" style="margin-top:10px">Start when you begin doing the task. You can pause if you step away.</p>
+</section>
+<section class="card" id="timer-card" aria-labelledby="timer-title">
+<h2 id="timer-title">Elapsed time</h2>
+<div class="clock" id="clock" aria-label="Elapsed time">00:00</div>
+<p id="active-name" class="mode">No task running</p>
+<div class="controls"><button id="pause" class="secondary" type="button" disabled>Pause</button><button id="stop" type="button" disabled>Finish</button></div>
+<p class="status" id="status" role="status">Ready when you are.</p>
+<div class="result" id="result" hidden>
+<h2>Your comparison</h2>
+<div class="barwrap"><div class="barline"><span>Estimated</span><span id="estimate-label"></span></div><div class="track" aria-hidden="true"><div class="bar" id="estimated-bar"></div></div></div>
+<div class="barwrap"><div class="barline"><span>Actual</span><span id="actual-label"></span></div><div class="track" aria-hidden="true"><div class="bar actual" id="actual-bar"></div></div></div>
+<p id="difference" style="font-weight:670;margin-bottom:8px"></p>
+<label for="reflection">Anything you noticed? (optional)</label>
+<textarea id="reflection" placeholder="Example: I needed to locate the earlier notes."></textarea>
+<button id="save" type="button" style="margin-top:12px;width:100%">Save comparison</button>
+<button id="discard" type="button" class="secondary" style="margin-top:8px;width:100%">Discard comparison</button>
+</div>
+</section>
+<section class="card wide" aria-labelledby="history-title">
+<h2 id="history-title">Your session</h2>
+<p id="empty" class="small">Saved comparisons appear here.</p>
+<ul id="history" class="history"></ul>
+<button id="export" type="button" class="secondary" disabled>Export session</button>
+<button id="clear" type="button" class="secondary" disabled>Clear history</button>
+<p class="small" id="history-message" role="status"></p>
+</section>
+</div>
+<p class="note"><strong>Private by design.</strong> No account, network, analytics or storage. Your timer works while this page stays open. Refreshing or closing it clears the session. Export intentionally if you want to keep your comparisons. Use a separate alarm for important deadlines.</p>
+<footer>Educational productivity example, not a clinical assessment or treatment. One comparison tells you about this task, not your ability.</footer>
+</main>
+<script>
+'use strict';
+/* MODEL_START */
+class TimeLab {
+  constructor(now=()=>performance.now()) { this.now=now; this.state='idle'; this.active=null; this.history=[]; this.total=0; this.began=0; }
+  start(name,estimate) {
+    if(this.state!=='idle') throw Error('Finish or discard the current comparison first.');
+    name=String(name??'').trim(); estimate=Number(estimate);
+    if(!name||!Number.isFinite(estimate)||estimate<0.1||estimate>1440) throw Error('Enter a task and an estimate from 0.1 to 1440 minutes.');
+    this.active={name,estimate}; this.total=0; this.began=this.now(); this.state='running';
+  }
+  elapsed() { return Math.max(0,this.total+(this.state==='running'?this.now()-this.began:0)); }
+  pause() { if(this.state!=='running') return; this.total=this.elapsed();this.state='paused'; }
+  resume() { if(this.state!=='paused') return; this.began=this.now();this.state='running'; }
+  finish() {
+    if(!['running','paused'].includes(this.state)) throw Error('No task to finish.');
+    this.total=this.elapsed(); this.state='finished'; return this.comparison();
+  }
+  comparison() {
+    if(!this.active) return null;
+    const actual=this.elapsed()/60000;
+    return {...this.active,actual,difference:actual-this.active.estimate};
+  }
+  save(note='') {
+    if(this.state!=='finished') throw Error('Finish this task first.');
+    const row={...this.comparison(),note:String(note).trim()};this.history.push(row);this.discard();return row;
+  }
+  discard(){this.state='idle';this.active=null;this.total=0;this.began=0;}
+  clear(){this.history=[];}
+}
+function fm(sec){const n=Math.max(0,Math.floor(sec/1000));return String(Math.floor(n/60)).padStart(2,'0')+':'+String(n%60).padStart(2,'0');}
+function round(n){return (Math.round(n*10)/10).toFixed(1);}
+function describe(d){return Math.abs(d)<0.05?'Estimate and elapsed time are close.':round(Math.abs(d))+' minutes '+(d>0?'longer':'shorter')+' than estimated.';}
+/* MODEL_END */
+const $=id=>document.getElementById(id), model=new TimeLab();
+function draw(){ $('clock').textContent=fm(model.elapsed()); }
+function setControls(){
+ const working=['running','paused'].includes(model.state);
+ $('setup-card').hidden=model.state!=='idle'; $('timer-card').className=model.state==='idle'?'card':'card wide';
+ $('settings').disabled=model.state!=='idle'; $('start').disabled=model.state!=='idle';
+ $('pause').disabled=!working; $('pause').textContent=model.state==='paused'?'Resume':'Pause'; $('stop').disabled=!working;
+ $('result').hidden=model.state!=='finished'; $('active-name').textContent=model.active?model.active.name:'No task running';
+}
+function renderHistory(){const h=$('history');h.replaceChildren();$('empty').hidden=model.history.length>0;
+ model.history.forEach(r=>{const li=document.createElement('li'),strong=document.createElement('strong'),summary=document.createElement('div');strong.textContent=r.name;summary.className='small';summary.textContent='Estimated '+round(r.estimate)+' min · Actual '+round(r.actual)+' min · '+describe(r.difference);li.append(strong,summary);if(r.note){const p=document.createElement('p');p.textContent=r.note;li.append(p);}h.append(li);});
+ $('export').disabled=$('clear').disabled=!model.history.length;
+}
+$('setup').addEventListener('submit',ev=>{ev.preventDefault();try{model.start($('task').value,$('estimate').value);$('status').textContent='Task started.';setControls();draw();$('pause').focus();}catch(e){$('status').textContent=e.message;}});
+$('pause').onclick=()=>{if(model.state==='running'){model.pause();$('status').textContent='Timer paused.';}else if(model.state==='paused'){model.resume();$('status').textContent='Timer resumed.';}setControls();draw();};
+$('stop').onclick=()=>{ const r=model.finish(),max=Math.max(r.estimate,r.actual,0.1);$('estimate-label').textContent=round(r.estimate)+' min';$('actual-label').textContent=round(r.actual)+' min';$('estimated-bar').style.width=(100*r.estimate/max)+'%';$('actual-bar').style.width=(100*r.actual/max)+'%';$('difference').textContent=describe(r.difference);$('status').textContent='Task finished. Save or discard the comparison.';setControls();draw();};
+$('save').onclick=()=>{model.save($('reflection').value);$('reflection').value='';$('task').value='';$('status').textContent='Comparison saved for this session.';setControls();draw();renderHistory();$('task').focus();};
+$('discard').onclick=()=>{model.discard();$('reflection').value='';$('status').textContent='Comparison discarded.';draw();setControls();$('task').focus();};
+$('export').onclick=()=>{const a=document.createElement('a');const url=URL.createObjectURL(new Blob([JSON.stringify(model.history,null,2)],{type:'application/json'}));a.href=url;a.download='time-lab-session.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);$('history-message').textContent='A local download was requested.';};
+$('clear').onclick=()=>{if(!window.confirm('Clear all saved comparisons in this session?'))return;model.clear();renderHistory();$('history-message').textContent='History cleared.';};
+setInterval(draw,250);draw();setControls();renderHistory();
+</script>
+</body>
+</html>

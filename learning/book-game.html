@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Book Quest | AI for ADHD</title>
+<style>
+:root { color-scheme:light; --ink:#152d3b; --quiet:#536772; --accent:#174f5b; --paper:#f5f2eb; --white:#fff; --line:#c7d3d7; --warm:#f0c075; font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink)}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}button:disabled{cursor:default}.wrap{max-width:880px;margin:auto;padding:20px 20px 44px}.hero{padding:30px 25px;background:#153d49;color:#fff;border-radius:18px;margin:12px 0 18px}.eyebrow{text-transform:uppercase;letter-spacing:.12em;font-size:.77rem;font-weight:750;color:#f0c075}.hero h1{font-size:clamp(2.45rem,8vw,4.1rem);letter-spacing:-.055em;line-height:1.05;margin:12px 0}.hero p{max-width:620px;margin:0;color:#e3eff0;font-size:1.03rem}.pill{display:inline-block;border:1px solid #83a2a8;border-radius:999px;color:#f4e9d7;font-weight:650;font-size:.83rem;padding:4px 12px;margin-top:19px}.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:23px;margin:0 0 18px;box-shadow:0 4px 20px #28434f0b}.card h2{margin:0 0 6px;font-size:1.35rem;letter-spacing:-.02em}.sub{color:var(--quiet);margin:0 0 15px}.label{font-size:.88rem;font-weight:750;color:#3c525d;margin:14px 0 7px;display:block}.choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}fieldset{border:0;margin:0;padding:0}fieldset+fieldset{margin-top:12px}legend{display:block;width:100%;font-weight:750;margin:14px 0 10px;padding:0}.option{display:flex;gap:8px;align-items:flex-start;border:1px solid var(--line);border-radius:11px;min-width:0;padding:11px;background:#fcfcfb}.option input{margin:6px 0 0;accent-color:var(--accent)}.option:has(input:checked){border-color:var(--accent);background:#e3eff0;box-shadow:inset 0 0 0 1px var(--accent)}.option:has(input:disabled){opacity:.56}.option strong{display:block;line-height:1.25}.option small{display:block;font-size:.78rem;color:var(--quiet);margin-top:4px}.action{display:inline-flex;justify-content:center;align-items:center;background:var(--accent);border:1px solid var(--accent);color:#fff;font-weight:720;padding:11px 17px;border-radius:9px;min-height:46px;text-align:center}.secondary{background:white;border-color:#80939c;color:#153d49}.quiet-button{border:1px solid var(--line);background:#f8f9f7;color:var(--ink);min-height:43px;padding:9px 13px;border-radius:9px;font-weight:650}.action:disabled,.quiet-button:disabled{opacity:.65}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #aa5600;outline-offset:3px}.controls{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:20px}.controls label{font-weight:650}.controls select{border:1px solid #8296a0;padding:9px;border-radius:9px;background:#fff}.spacer{flex:1}.meta{display:flex;align-items:center;justify-content:space-between;gap:11px;color:var(--quiet);font-size:.88rem;flex-wrap:wrap}.progress{display:block;width:100%;height:10px;margin:9px 0 20px;accent-color:var(--accent);appearance:none;border:0;background:#e5ebeb;border-radius:999px;overflow:hidden}.progress::-webkit-progress-bar{background:#e5ebeb;border-radius:999px}.progress::-webkit-progress-value{background:#27716b;border-radius:999px}.progress::-moz-progress-bar{background:#27716b;border-radius:999px}.q{font-size:clamp(1.25rem,4vw,1.85rem);font-weight:740;line-height:1.32;letter-spacing:-.016em;overflow-wrap:anywhere;margin:19px 0}.feedback{border-radius:9px;background:#edf5ef;border-left:4px solid #3d8060;padding:13px;margin:14px 0;overflow-wrap:anywhere}.feedback p{margin:6px 0}.source{display:block;font-size:.85rem;color:var(--quiet);margin-top:8px}.answers{display:grid;gap:9px}.answer{display:block;width:100%;text-align:left;white-space:normal;overflow-wrap:anywhere;padding:13px;border:1px solid #8fa3ac;background:#f9faf8;color:var(--ink);border-radius:9px;min-height:48px;font-weight:650}.answer.correct{border-color:#31704f;background:#e1f1e8;color:#1c5137}.answer.wrong{border-color:#a76a1c;background:#fff2d8;color:#754a17}.answer:disabled{opacity:1}.match{display:grid;grid-template-columns:1fr 1fr;gap:15px}.match h3{font-size:1rem;margin:8px 0}.match .answer{font-size:.9rem;margin-bottom:8px}.answer.chosen{background:#dfedf0;color:#113f4a;border:2px solid var(--accent)}.answer.paired{background:#e9f2ec;color:#2f654b;text-decoration:none;border:1px solid #a1c5ae}.note{background:#f9f4e6;border-left:3px solid #b78634;padding:12px 15px;font-size:.9rem;margin:12px 0}.status{font-size:.93rem;color:var(--quiet);min-height:1.45rem;margin:8px 0 0}.status:empty{min-height:0;margin:0}.deck-details summary{cursor:pointer;font-weight:730;font-size:1.08rem}.deck-details[open] summary{margin-bottom:12px}textarea{width:100%;min-height:150px;resize:vertical;border:1px solid #8fa3ac;border-radius:10px;padding:12px;font:14px/1.5 ui-monospace,monospace;tab-size:2;background:#fdfdfd}.error{color:#983a20;font-weight:650}.smallprint{font-size:.86rem;color:var(--quiet);margin:18px 2px}.empty{padding:20px 0;color:var(--quiet)}.review-list{padding-left:20px;overflow-wrap:anywhere}.review-list li{margin:9px 0}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}.hide{display:none!important}@media(max-width:650px){.wrap{padding:13px 12px 28px}.hero,.card{padding:18px}.hero{margin-top:0}.choices{grid-template-columns:1fr}.option small{margin-top:2px}.match{grid-template-columns:1fr}.controls .spacer{display:none}.controls .action{flex-grow:1}.q{font-size:1.33rem}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+</style></head>
+<body><div class="wrap"><header class="hero"><div class="eyebrow">AI for ADHD · Learning lab</div><h1>Book Quest</h1><p>Turn a few ideas into practice. Choose a game, choose a level, and work at your own pace.</p><span class="pill">Offline · No timer · No account</span></header>
+<main><section class="card" aria-labelledby="setup-heading"><h2 id="setup-heading">Choose your practice</h2><p id="deck-summary" class="sub" aria-live="polite"></p>
+<fieldset><legend>Game type</legend><div class="choices">
+<label class="option"><input name="mode" value="recall" type="radio" checked><span><strong>Recall</strong><small>Think, reveal, check your understanding.</small></span></label>
+<label class="option"><input name="mode" value="choice" type="radio"><span><strong>Choice</strong><small>Pick an answer and review it.</small></span></label>
+<label class="option"><input name="mode" value="match" type="radio"><span><strong>Match</strong><small>Pair questions with distinct answers.</small></span></label>
+</div></fieldset>
+<fieldset><legend>Level</legend><div class="choices">
+<label class="option"><input name="level" value="1" type="radio" checked><span><strong>1. Remember</strong><small id="level-1-count">Basic ideas</small></span></label>
+<label class="option"><input name="level" value="2" type="radio"><span><strong>2. Explain</strong><small id="level-2-count">Connections</small></span></label>
+<label class="option"><input name="level" value="3" type="radio"><span><strong>3. Apply</strong><small id="level-3-count">Decisions and examples</small></span></label>
+</div></fieldset>
+<div class="controls"><label for="count">Practice length</label><select id="count"><option value="4">Up to 4 cards</option><option value="8">Up to 8 cards</option><option value="all">All cards in level</option></select><span class="spacer"></span><button class="action" id="start">Start practice</button></div><p id="setup-status" class="status" aria-live="polite"></p></section>
+<section class="card" id="arena" aria-labelledby="arena-heading"><h2 id="arena-heading" tabindex="-1">Ready when you are</h2><p class="empty">The example deck teaches a few project-planning concepts. Start with Recall or try another game.</p></section>
+<details class="card deck-details"><summary>Use your own question cards</summary><p class="sub">Generate and verify cards with your chosen AI assistant or write your own. Paste a JSON array of up to 60 cards. Keep the source material private and check the answers before playing.</p><label class="label" for="deck-input">Question cards (JSON)</label><textarea id="deck-input" maxlength="120000" spellcheck="false" placeholder='[{"level":1,"question":"What is a milestone?","answer":"A progress checkpoint.","source":"My notes, page 2"}]'></textarea><div class="controls"><button class="action" id="import">Load cards</button><button class="quiet-button" id="sample">Use example deck</button><button class="quiet-button" id="export">Download current deck</button></div><p id="import-status" class="status" aria-live="polite"></p><p class="note">A question and answer are required. Level is 1, 2 or 3; source is optional. Loading a different deck restarts your practice. Your cards are treated as text, never code. The app does not generate questions or read book files.</p></details>
+</main><footer class="smallprint">Educational prototype. No data is sent, stored between sessions, or used to make a health assessment. Download your deck before leaving if you want to keep it. A game score measures your responses to its cards, not your ability or health.</footer></div>
+<script>
+'use strict';
+const sampleRaw = [
+ {level:1,question:'What is a project milestone?',answer:'A meaningful checkpoint used to assess progress.',source:'Fictional planning notes, 1'},
+ {level:1,question:'What does a task owner do?',answer:'Takes responsibility for moving the agreed task forward.',source:'Fictional planning notes, 1'},
+ {level:1,question:'What is a dependency?',answer:'A condition or earlier task that another task relies on.',source:'Fictional planning notes, 2'},
+ {level:1,question:'What is a deadline?',answer:'The agreed latest date or time for completing an item.',source:'Fictional planning notes, 2'},
+ {level:2,question:'Why break a report into milestones?',answer:'Each checkpoint lets the team see progress, review work and identify delays earlier.',source:'Fictional planning notes, 3'},
+ {level:2,question:'Why confirm a task owner and a deadline together?',answer:'The person responsible can judge whether the date is feasible and raise conflicts.',source:'Fictional planning notes, 3'},
+ {level:2,question:'Why separate ideas from commitments?',answer:'Captured ideas can be considered later without treating every thought as a promise.',source:'Fictional planning notes, 4'},
+ {level:2,question:'Why check a plan against a calendar?',answer:'The available time and other commitments help determine whether the plan fits.',source:'Fictional planning notes, 4'},
+ {level:3,question:'A review is due Friday. You need approval first and the approver is away Thursday. What should you check?',answer:'Confirm the approval dependency and agree an earlier feasible review time.',source:'Fictional planning notes, 5'},
+ {level:3,question:'You remember a new business idea while working on an invoice. What could you do?',answer:'Capture the idea in a separate list, then return to the current invoice if appropriate.',source:'Fictional planning notes, 5'},
+ {level:3,question:'A teammate owns two tasks due at the same time. What is a useful next step?',answer:'Check their capacity and agree which task takes priority or how to share the work.',source:'Fictional planning notes, 6'},
+ {level:3,question:'A milestone slips and another task depends on it. What should the project owner do?',answer:'Notify the affected people and agree a revised plan based on the actual dependency.',source:'Fictional planning notes, 6'}
+];
+const $=id=>document.getElementById(id);
+const arena=$('arena');
+function el(tag,text,cls){const item=document.createElement(tag);if(text!==undefined)item.textContent=text;if(cls)item.className=cls;return item;}
+function button(label,action,cls='action'){const item=el('button',label,cls==='secondary'?'action secondary':cls);item.type='button';item.addEventListener('click',action);return item;}
+function normalize(s){return s.trim().replace(/\s+/g,' ').toLowerCase();}
+function parseDeck(input){
+ const raw=typeof input==='string'?JSON.parse(input):input;if(!Array.isArray(raw)||raw.length<1||raw.length>60)throw new Error('Provide an array of 1 to 60 cards.');
+ const seen=new Set();return raw.map((c,i)=>{if(!c||typeof c!=='object'||Array.isArray(c))throw new Error(`Card ${i+1} must be an object.`);
+ if(!Number.isInteger(c.level)||c.level<1||c.level>3)throw new Error(`Card ${i+1}: level must be the number 1, 2 or 3.`);
+ const clean=(value,name,max,required=true)=>{if(!required&&value===undefined)return '';if(typeof value!=='string'||(required&&!value.trim())||value.trim().length>max)throw new Error(`Card ${i+1}: ${name} must be ${required?'non-empty ':''}text of no more than ${max} characters.`);return value.trim();};
+ const question=clean(c.question,'question',300), answer=clean(c.answer,'answer',600), source=clean(c.source,'source',200,false);const key=`${c.level}:${normalize(question)}`;
+ if(seen.has(key))throw new Error(`Card ${i+1} duplicates a question in this level.`);seen.add(key);return {id:i+1,level:c.level,question,answer,source};});
+}
+function shuffle(items){const a=[...items];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function uniqueAnswers(cards){const seen=new Set();return cards.filter(c=>{const key=normalize(c.answer);if(seen.has(key))return false;seen.add(key);return true;});}
+function choiceSet(card,deck){const other=uniqueAnswers(shuffle(deck.filter(c=>normalize(c.answer)!==normalize(card.answer)))).slice(0,3);return shuffle([{text:card.answer,correct:true},...other.map(c=>({text:c.answer,correct:false}))]);}
+let deck=parseDeck(sampleRaw),deckName='Example deck',session=null;
+function selection(name){const r=document.querySelector(`input[name="${name}"]:checked`);return r?r.value:null;}
+function refreshDeck(){
+ $('deck-summary').textContent=`${deckName} · ${deck.length} cards`;
+ const first=deck[0].level;let checked=false;
+ for(const radio of document.querySelectorAll('input[name="level"]')){const count=deck.filter(c=>c.level===Number(radio.value)).length;radio.disabled=count===0;$(`level-${radio.value}-count`).textContent=`${count} card${count===1?'':'s'}`;if(radio.checked&&!radio.disabled)checked=true;}
+ if(!checked)document.querySelector(`input[name="level"][value="${first}"]`).checked=true;
+ $('setup-status').textContent='';
+}
+function resetArena(){session=null;const h=el('h2','Ready when you are');h.id='arena-heading';h.tabIndex=-1;arena.replaceChildren(h,el('p','Choose a level and mode above. You can stop at any time.','empty'));}
+function setDeck(cards,name){deck=cards;deckName=name;refreshDeck();resetArena();}
+function startSession(cards,mode,level,keepOrder=false){
+ let queue=keepOrder?[...cards]:shuffle(cards);
+ if(mode==='match')queue=uniqueAnswers(queue);
+ if(!queue.length){$('setup-status').textContent='There are no cards to play in this level.';return;}
+ if(mode==='choice'&&uniqueAnswers(deck).length<2){$('setup-status').textContent='Choice needs two distinct answers. Try Recall, or add more cards.';return;}
+ if(mode==='match'&&queue.length<2){$('setup-status').textContent='Match needs at least two different answers in a level. Try Recall.';return;}
+ session={mode,level,queue,index:0,correct:0,attempted:0,skipped:0,review:[],round:null,current:null,ended:false};
+ $('setup-status').textContent=mode==='match'&&queue.length<cards.length?'Duplicate answers were left out so each pair has one match.':''; renderQuestion(true);
+}
+$('start').addEventListener('click',()=>{
+ const level=Number(selection('level')),mode=selection('mode'), limit=$('count').value;
+ let chosen=shuffle(deck.filter(c=>c.level===level));if(mode==='match')chosen=uniqueAnswers(chosen);if(limit!=='all')chosen=chosen.slice(0,Number(limit));startSession(chosen,mode,level,true);
+});
+function heading(text){const h=el('h2',text);h.id='arena-heading';h.tabIndex=-1;return h;}
+function showProgress(done,total){const p=el('progress',undefined,'progress');p.id='session-progress';p.max=total;p.value=done;p.setAttribute('aria-label',`${done} of ${total} cards processed`);return p;}
+function renderTop(title,processed){
+ const h=heading(title),meta=el('div',undefined,'meta');meta.append(el('span',`Level ${session.level} · ${session.mode==='recall'?'Recall':session.mode==='choice'?'Choice':'Match'}`),button('Finish early',finish,'quiet-button'));
+ const count=el('span',`${processed} of ${session.queue.length} cards processed`);count.id='processed-count';meta.prepend(count);
+ arena.replaceChildren(h,meta,showProgress(processed,session.queue.length));return h;
+}
+function updateProgress(){const done=session.index+1, total=session.queue.length;const bar=$('session-progress'),count=$('processed-count');if(bar){bar.value=done;bar.setAttribute('aria-label',`${done} of ${total} cards processed`);}if(count)count.textContent=`${done} of ${total} cards processed`;}
+function sourceText(card){return card.source?el('span',`Source: ${card.source}`,'source'):el('span','Source: check your original notes.','source');}
+function feedback(text,card){const b=el('div',undefined,'feedback');b.setAttribute('role','status');b.append(el('p',text),el('p',`Answer: ${card.answer}`),sourceText(card));return b;}
+function advance(skip=false){
+ if(!session||session.index>=session.queue.length||session.ended)return;
+ if(skip){session.skipped++;session.review.push(session.queue[session.index]);}
+ session.index++;session.current=null;renderQuestion(true);
+}
+function renderQuestion(focus=false){
+ if(!session||session.ended)return;if(session.index>=session.queue.length){finish();return;}
+ if(session.mode==='match'){renderMatch(focus);return;}
+ const card=session.queue[session.index],h=renderTop('Practice card',session.index),q=el('p',card.question,'q');arena.append(q);
+ if(session.mode==='recall')renderRecall(card);else renderChoice(card);
+ if(focus)h.focus();
+}
+function renderRecall(card){
+ const actions=el('div',undefined,'controls'),reveal=button('Reveal answer',()=>{
+ reveal.disabled=true;skip.disabled=true;const box=feedback('Compare with your answer.',card),rating=el('div',undefined,'controls');
+ const rate=good=>{if(got.disabled)return;got.disabled=true;review.disabled=true;session.current='answered';session.attempted++;updateProgress();if(good)session.correct++;else session.review.push(card);rating.append(button('Next card',()=>advance())); const message=el('p',good?'Saved as recalled.':'Saved for later review.','status');message.setAttribute('role','status');rating.append(message);rating.querySelector('button:last-of-type').focus();};
+ const got=button('I recalled it',()=>rate(true)), review=button('Review again later',()=>rate(false),'secondary');rating.append(got,review);arena.append(box,rating);got.focus();
+ }),skip=button('Skip for now',()=>advance(true),'secondary');actions.append(reveal,skip);arena.append(el('p','Say or think of the answer before revealing it.','sub'),actions);
+}
+function renderChoice(card){
+ const choices=choiceSet(card,deck),container=el('div',undefined,'answers'),actions=el('div',undefined,'controls'),skip=button('Skip for now',()=>advance(true),'secondary');
+ const controls=[];let answered=false;for(const choice of choices){const b=button(choice.text,()=>{if(answered)return;answered=true;skip.disabled=true;session.current='answered';session.attempted++;updateProgress();if(choice.correct)session.correct++;else session.review.push(card);
+ for(const item of controls){item.button.disabled=true;if(item.choice.correct){item.button.classList.add('correct');item.button.append(el('span',' (correct answer)','sr-only'));}else if(item.choice===choice)item.button.classList.add('wrong');}
+ arena.append(feedback(choice.correct?'That is the listed answer.':'Review the listed answer before moving on.',card));const next=button('Next card',()=>advance());const row=el('div',undefined,'controls');row.append(next);arena.append(row);next.focus();
+ },'answer');controls.push({choice,button:b});container.append(b);}actions.append(skip);arena.append(el('p','Choose the answer that fits this question. Check the source if an option is ambiguous.','sub'),container,actions);
+}
+function makeRound(){const remaining=session.queue.length-session.index;const size=remaining===5?3:4;const cards=session.queue.slice(session.index,session.index+size);return {cards,answers:shuffle(cards),matched:new Set(),selected:null,message:'Choose a question first, then its answer.'};}
+function renderMatch(focus=false,focusTo='heading'){
+ if(!session.round)session.round=makeRound();const r=session.round,h=renderTop('Find the matching pair',session.index+r.matched.size);
+ const msg=el('p',r.message,'status');msg.setAttribute('role','status');msg.id='match-status';arena.append(msg);
+ const columns=el('div',undefined,'match'),questions=el('div'),answers=el('div');questions.append(el('h3','Questions'));answers.append(el('h3','Answers'));
+ for(const c of r.cards){const marked=r.matched.has(c.id),b=button((marked?'Matched: ':'')+c.question,()=>{r.selected=c.id;r.message='Now choose its answer.';renderMatch(true,'answer');},'answer');b.dataset.questionId=c.id;b.disabled=marked;if(marked)b.classList.add('paired');if(r.selected===c.id)b.classList.add('chosen');b.setAttribute('aria-pressed',String(r.selected===c.id));questions.append(b);}
+ for(const c of r.answers){const marked=r.matched.has(c.id),b=button((marked?'Matched: ':'')+c.answer,()=>{
+ if(r.selected===null){r.message='Choose a question first.';msg.textContent=r.message;return;}
+ if(c.id!==r.selected){r.message='That pair does not match. Try again when ready.';msg.textContent=r.message;return;}
+ r.matched.add(c.id);r.selected=null;session.correct++;session.attempted++;r.message=`Matched. ${c.source?'Source: '+c.source:'Check your original notes.'}`;renderMatch(true,'question');},'answer');b.dataset.answerId=c.id;b.disabled=marked;if(marked)b.classList.add('paired');answers.append(b);}
+ columns.append(questions,answers);arena.append(columns);const controls=el('div',undefined,'controls');
+ if(r.matched.size===r.cards.length){controls.append(button('Continue',()=>endRound(false)));}else{controls.append(button('Skip remaining in this set',()=>endRound(true),'secondary'));}
+ arena.append(controls);
+ if(focus){const target=focusTo==='answer'?answers.querySelector('button:not(:disabled)'):focusTo==='question'?questions.querySelector('button:not(:disabled)'):h;(target||controls.querySelector('button')||h).focus();}
+}
+function endRound(skip){const r=session.round;if(skip){for(const c of r.cards){if(!r.matched.has(c.id)){session.skipped++;session.review.push(c);}}}session.index+=r.cards.length;session.round=null;renderQuestion(true);}
+function finish(){
+ if(!session||session.ended)return;const s=session;s.ended=true;
+ const processed=Math.min(s.queue.length,s.index+(s.round?s.round.matched.size:(s.current==='answered'?1:0))); const h=heading('Session complete');arena.replaceChildren(h,showProgress(processed,s.queue.length));
+ arena.append(el('p',`You processed ${processed} of ${s.queue.length} cards. ${s.skipped?`${s.skipped} were skipped. `:''}${s.mode==='match'?`${s.correct} pairs matched.`:s.mode==='recall'?`${s.correct} of ${s.attempted} self-checked responses recalled.`:`${s.correct} of ${s.attempted} submitted choices correct.`}`));
+ arena.append(el('p','You can stop here, return to this topic another day, or revisit cards from this session.','sub'));
+ const controls=el('div',undefined,'controls');controls.append(button('Choose another practice',()=>{document.querySelector('input[name="mode"]:checked').focus();},'secondary'));
+ if(s.review.length){const unique=[...new Map(s.review.map(c=>[c.id,c])).values()];const review=el('ul',undefined,'review-list');for(const c of unique){const item=el('li',c.question);review.append(item);}arena.append(el('h3','Cards to revisit'),review);controls.append(button('Review these cards',()=>startSession(unique,'recall',s.level,true)));}
+ arena.append(controls);h.focus();
+}
+$('import').addEventListener('click',()=>{const status=$('import-status');try{const cards=parseDeck($('deck-input').value);setDeck(cards,'Your deck');status.className='status';status.textContent=`Loaded ${cards.length} cards. Choose your level above.`;$('start').focus();}catch(error){status.className='status error';status.textContent=`Could not load deck. ${error instanceof SyntaxError?'Check that the JSON is valid.':error.message}`;}});
+$('sample').addEventListener('click',()=>{setDeck(parseDeck(sampleRaw),'Example deck');$('import-status').className='status';$('import-status').textContent='Example deck restored.';});
+$('export').addEventListener('click',()=>{const content=JSON.stringify(deck.map(({id,...card})=>card),null,2),url=URL.createObjectURL(new Blob([content],{type:'application/json'}));const link=document.createElement('a');link.href=url;link.download='book-quest-cards.json';link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);$('import-status').textContent='Download requested. Check your downloads.';});
+refreshDeck();
+</script></body></html>

@@ -1,6 +1,10 @@
 # Evidence and sources
 
-Reviewed 29 December 2026. These sources inform explanations and risk controls. They do not establish the clinical effectiveness of the AI workflows provided here.
+Updated 31 December 2026. These sources inform explanations and risk controls. They do not establish the clinical effectiveness of the AI workflows provided here.
+
+## Detailed ADHD research
+
+Read the [annotated ADHD research catalogue](evidence/research.md) for recent evidence on life impacts, reported strengths, creativity, employment and entrepreneurship. It distinguishes clinical descriptions, associations, lived experiences and causal evidence.
 
 ## ADHD: clinical context
 
@@ -28,3 +32,9 @@ A prompt cannot enable these features. A proposed reminder is not a delivered re
 ## Project source and limits
 
 The use-case categories derive from Adrian Dunkley's AI for ADHD v4 carousel and captions. The workflows are original practical examples. No controlled evaluation of them was supplied or performed. Task completion and effort observations do not measure ADHD severity or demonstrate symptom improvement.
+
+## Learning and widgets
+
+- [Learning resources and NotebookLM product references](learning/README.md); [NotebookLM audio study workflow](learning/notebooklm-audio.md).
+- [Claude Artifact design and official platform references](widgets/README.md).
+- [Life playbooks](life-playbooks/README.md) connect practical experiments to everyday circumstances.

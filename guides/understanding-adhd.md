@@ -11,3 +11,7 @@ AI workflows here are practical options to test, not ADHD treatments. The toolki
 ## You choose what to disclose
 
 You can describe a working preference without disclosing a diagnosis: "Give me written steps and one immediate action." Keep diagnoses out of meeting titles and shared task records unless you intentionally choose to disclose them.
+
+## Read the expanded evidence guide
+
+Explore [ADHD symptoms and presentations](../evidence/what-is-adhd.md), [life impacts](../evidence/life-impacts.md), [reported strengths and limitations](../evidence/strengths.md), [the practical support map](../evidence/support-map.md), and [annotated research sources](../evidence/research.md).
