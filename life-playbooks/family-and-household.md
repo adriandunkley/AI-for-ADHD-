@@ -44,4 +44,8 @@ It can be useful to write down the facts of a disagreement, allow time for a res
 
 Keep children's records and family members' confidential information out of public or shared AI artifacts. If you want to use AI with a child, choose age-appropriate tools, follow platform age requirements, supervise generated content and avoid uploading their identity or school records.
 
+## If someone you love has ADHD
+
+Read the dedicated [family support guide](../family/README.md), use the [family AI prompts](../family/ai-family-prompts.md), or print one of the [family handouts](../family/handouts/README.md). Choose a change together; do not monitor or rank family members.
+
 [Back to life playbooks](README.md)

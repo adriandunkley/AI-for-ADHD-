@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="494" viewBox="0 0 1000 494" role="img" aria-labelledby="diagram-title diagram-description"><title id="diagram-title">Timeboxing: give one task a boundary</title><desc id="diagram-description">Choose one task, estimate an interval from available time, protect a single work block, then stop and review. Close the box if done or shrink, defer or reschedule unfinished work.</desc><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#24685F"/></marker></defs><rect width="1000" height="494" fill="#FBF7EF" rx="12"/>
+<text x="40" y="67" text-anchor="start" font-family="Times New Roman, Liberation Serif, serif" font-weight="bold" font-size="38" fill="#203743">Timeboxing: give one task a boundary</text>
+<line x1="40" y1="87" x2="960" y2="87" stroke="#C6CCC4" stroke-width="1.5"/>
+<rect x="40.0" y="123" width="211.25" height="180" rx="8" fill="#FFFDF8" stroke="#C6CCC4" stroke-width="1.4"/>
+<text x="145.625" y="156" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-weight="bold" font-size="21" fill="#A84931">01</text>
+<text x="145.625" y="201" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-weight="bold" font-size="25" fill="#203743">Choose task</text>
+<text x="145.625" y="249" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-weight="normal" font-size="18" fill="#56696B">One outcome</text>
+<text x="145.625" y="272" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-weight="normal" font-size="18" fill="#56696B">with a finish point</text>
+<line x1="255.25" y1="213" x2="272.25" y2="213" stroke="#24685F" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="276.25" y="123" width="211.25" height="180" rx="8" fill="#FFFDF8" stroke="#C6CCC4" stroke-width="1.4"/>
+<text x="381.875" y="156" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-weight="bold" font-size="21" fill="#A84931">02</text>
+<text x="381.875" y="201" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-weight="bold" font-size="25" fill="#203743">Estimate</text>
+<text x="381.875" y="249" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-weight="normal" font-size="18" fill="#56696B">Check available time</text>
+<text x="381.875" y="272" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-weight="normal" font-size="18" fill="#56696B">and leave a buffer</text>
+<line x1="491.5" y1="213" x2="508.5" y2="213" stroke="#24685F" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="512.5" y="123" width="211.25" height="180" rx="8" fill="#F0E2D9" stroke="#C6CCC4" stroke-width="1.4"/>
+<text x="618.125" y="156" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-weight="bold" font-size="21" fill="#A84931">03</text>
+<text x="618.125" y="188" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-weight="bold" font-size="25" fill="#203743">Protect one</text>
+<text x="618.125" y="215" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-weight="bold" font-size="25" fill="#203743">work block</text>
+<text x="618.125" y="249" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-weight="normal" font-size="18" fill="#56696B">Set an independent</text>
+<text x="618.125" y="272" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-weight="normal" font-size="18" fill="#56696B">timer if useful</text>
+<line x1="727.75" y1="213" x2="744.75" y2="213" stroke="#24685F" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="748.75" y="123" width="211.25" height="180" rx="8" fill="#E1ECE4" stroke="#C6CCC4" stroke-width="1.4"/>
+<text x="854.375" y="156" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-weight="bold" font-size="21" fill="#A84931">04</text>
+<text x="854.375" y="201" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-weight="bold" font-size="25" fill="#203743">Stop and review</text>
+<text x="854.375" y="249" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-weight="normal" font-size="18" fill="#56696B">Record what is done</text>
+<text x="854.375" y="272" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-weight="normal" font-size="18" fill="#56696B">and what remains</text>
+<path d="M854.375,304 V324 H500 V343" fill="none" stroke="#24685F" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="40" y="352" width="920" height="94" rx="8" fill="#FFFDF8" stroke="#C6CCC4" stroke-width="1.4"/>
+<text x="62" y="385" text-anchor="start" font-family="Times New Roman, Liberation Serif, serif" font-weight="bold" font-size="24" fill="#24685F">If done</text>
+<text x="62" y="415" text-anchor="start" font-family="Times New Roman, Liberation Serif, serif" font-weight="normal" font-size="20" fill="#56696B">Close the box and move on.</text>
+<line x1="500" y1="373" x2="500" y2="425" stroke="#C6CCC4" stroke-width="1.5"/>
+<text x="524" y="385" text-anchor="start" font-family="Times New Roman, Liberation Serif, serif" font-weight="bold" font-size="24" fill="#24685F">If unfinished</text>
+<text x="524" y="415" text-anchor="start" font-family="Times New Roman, Liberation Serif, serif" font-weight="normal" font-size="20" fill="#56696B">Capture a restart step; shrink, defer or reschedule.</text>
+<text x="40" y="475" text-anchor="start" font-family="Times New Roman, Liberation Serif, serif" font-weight="bold" font-size="22" fill="#24685F">Protect rest and other commitments. The box is a boundary, not a test.</text>
+</svg>

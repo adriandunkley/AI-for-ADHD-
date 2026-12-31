@@ -2,13 +2,15 @@
 
 This guide translates ten everyday problems into small AI-assisted experiments. Choose the one that costs you the most effort today. Try it for a week, then keep it only if it helps.
 
-**Pick your entry point:** [Find one tool](tools/README.md), [understand ADHD](evidence/README.md), [build a personal widget](widgets/README.md), [learn with games and audio](learning/README.md), or [choose a life playbook](life-playbooks/README.md).
+**Pick your entry point:** [Find one tool](tools/README.md), [understand ADHD](evidence/README.md), [build a personal widget](widgets/README.md), [learn with games and audio](learning/README.md), [choose a life playbook](life-playbooks/README.md), [manage attention](attention/README.md), [choose a planning method](productivity/README.md), or [support someone you love](family/README.md).
 
 ![Choose a path: get unstuck, know yourself, or learn your way.](assets/visuals/choose-a-path.svg)
 
 You can start with the smallest useful action. There is no requirement to finish every section.
 
 Some adults with ADHD have difficulty planning, managing time, remembering appointments and completing large projects. People's experiences differ. These exercises are practical ideas to test, not treatments or a way to diagnose ADHD. See the [NIMH ADHD guide](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) and [NICE guidance](https://www.nice.org.uk/guidance/ng87).
+
+**Use your own assistant:** [ChatGPT](platforms/chatgpt.md) · [Claude](platforms/claude.md) · [Gemini](platforms/gemini.md). Reusable [skills](skills/README.md) and prompts are available without native skill support.
 
 ## 1. Set up one place for commitments
 

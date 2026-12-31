@@ -38,3 +38,12 @@ The use-case categories derive from Adrian Dunkley's AI for ADHD v4 carousel and
 - [Learning resources and NotebookLM product references](learning/README.md); [NotebookLM audio study workflow](learning/notebooklm-audio.md).
 - [Claude Artifact design and official platform references](widgets/README.md).
 - [Life playbooks](life-playbooks/README.md) connect practical experiments to everyday circumstances.
+
+## Family support and practical planning
+
+- NICE NG87: [information and support for people with ADHD and their families and carers](https://www.nice.org.uk/guidance/ng87/chapter/recommendations#information-and-support).
+- CDC: [behaviour therapy and parenting guidance](https://www.cdc.gov/adhd/treatment/behavior-therapy.html). Includes routines, shorter instructions and organisational support; professional parent training is distinct from the educational handouts here.
+- CHADD: [relationships and social skills for adults](https://chadd.org/for-adults/relationships-social-skills/). Practical support and relationship resources.
+- [Family guides and handouts](family/README.md) give examples of working on one shared routine or conversation with consent. They are not clinical advice or treatment.
+- [Productivity methods](productivity/methods/README.md) include method-specific sources; [attention tools](attention/README.md) distinguish practical experiments from evidence on ADHD and learning.
+- [Platform setup guides](platforms/README.md) include links to official documentation checked on 31 December 2026. A Markdown skill is an instruction set, not proof that a feature is enabled or that an external action has happened.

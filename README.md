@@ -26,6 +26,9 @@ I hope you use it to embrace your best.
 - **I want to understand ADHD:** [Read the research and practical support guide](evidence/README.md).
 - **I want to learn differently:** [Turn reading into games, questions and audio](learning/README.md).
 - **I want a tool for my own needs:** [Build a Claude widget](widgets/README.md) or adapt an [AI agent](agents/SETUP.md).
+- **I want to plan my day or reach a goal:** [Choose a productivity method](productivity/README.md).
+- **I keep losing focus or my place:** [Choose an attention tool](attention/README.md).
+- **Someone I love has ADHD:** [Find family support and printable handouts](family/README.md).
 - **I want to make work or home life easier:** [Choose a life playbook](life-playbooks/README.md).
 
 You can start in two minutes. Pick one task that is giving you trouble. Copy a prompt, use a fictional example or a small piece of your own information, and check the result. Keep what helps.
@@ -66,6 +69,24 @@ You can make a small widget for a routine, a planning assistant or an interrupti
 
 **Make your own:** [Claude Artifact widget prompts](widgets/README.md) · [All reusable prompts](prompts/) · [Agent instructions](agents/SETUP.md) · [AI skills](skills/) · [Templates](templates/)
 
+## Plan your day. Protect your attention.
+
+A long list is not a day's work. Begin with one method that addresses your current difficulty.
+
+| What you need | Where to start |
+| --- | --- |
+| Turn one goal into a practical plan | [Harada 64](productivity/methods/01-harada-64.md) |
+| Protect time for one task | [Timeboxing](productivity/methods/02-timeboxing.md) |
+| Pick what matters today | [Prioritise tasks](productivity/methods/04-urgent-important.md) |
+| Start when you feel stuck | [Focus restart](attention/02-focus-restart.md) |
+| Keep your place when interrupted | [Interruption recovery](attention/09-interruption-recovery.md) |
+
+![One goal can lead to eight supporting areas and 64 candidate actions, but you choose just one next action.](productivity/diagrams/harada-64-map.svg)
+
+[10 productivity methods](productivity/README.md) · [10 attention tools](attention/README.md) · [Reusable AI skills](skills/README.md)
+
+**Choose your AI:** [ChatGPT](platforms/chatgpt.md) · [Claude](platforms/claude.md) · [Gemini](platforms/gemini.md). Every method works as a copy-and-paste Markdown prompt, even without native skill support.
+
 ## Learn your way
 
 ![Learning cycle: read or listen, recall, play, check the source, then return to it another day.](assets/visuals/learning-loop.svg)
@@ -81,6 +102,12 @@ Use what you learn here to make commitments, decisions and routines clearer. A s
 ![Work commitments and home commitments point to a trusted list with a task, owner, due date and review.](assets/visuals/work-home.svg)
 
 [Life playbooks](life-playbooks/README.md) · [Daily workflows](workflows/) · [Ten-workflow quick start](START-HERE.md)
+
+### For family members
+
+If someone you love has ADHD, you can help without taking over. The [family guide](family/README.md) covers adults, children and teenagers, shared responsibilities and difficult conversations. The [printable handouts](family/handouts/README.md) give you something you can work through together, one page at a time.
+
+![Notice the difficulty, ask what helps, agree on a small change and review it together.](family/diagrams/support-with-consent.svg)
 
 ## Keep control of your information
 
