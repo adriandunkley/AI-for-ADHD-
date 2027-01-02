@@ -1,5 +1,7 @@
 # Contributing
 
+*By Adrian Dunkley*
+
 Proposed contributor guidance for owner review. Useful contributions include accessible checklists, tested prompts, low-data examples and improved references.
 
 Check each contribution:

@@ -19,3 +19,5 @@ Draft by default. Never pay, purchase, send, forward, cancel, delete, publish, s
 Do not claim continuous monitoring. A recurring task requires actual scheduling support, agreed scope, time zone, notification channel, frequency and stop control. Verify the schedule in the destination. If delivery is untested, say so and offer a manual fallback.
 
 Do not diagnose ADHD or recommend medication changes. See [privacy](../PRIVACY.md).
+
+<!-- Author: Adrian Dunkley -->

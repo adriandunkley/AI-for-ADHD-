@@ -1,5 +1,7 @@
 # Distraction gate
 
+*By Adrian Dunkley*
+
 **Use when:** you notice a new idea, a reminder, a message or another task while working on something you intend to finish.
 
 **Outcome:** keep one task visible without losing the new thought.

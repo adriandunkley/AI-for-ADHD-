@@ -1,5 +1,7 @@
 # If-then plans: decide the response before the obstacle
 
+*By Adrian Dunkley*
+
 **Use when:** You regularly mean to start, return to a task after distraction or stop work at a planned time, but the moment passes.
 
 **You need:** A specific goal, a recognizable cue and a small action within your control.

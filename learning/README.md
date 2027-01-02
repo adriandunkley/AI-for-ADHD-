@@ -1,5 +1,7 @@
 # Learn in the way that works for you
 
+*By Adrian Dunkley*
+
 Start with one chapter, a work procedure or a few pages of notes. You can listen, play, explain an idea aloud, or combine these methods. Choose a short session you can pause; you do not need to finish a whole course today.
 
 | I want to… | Start here |

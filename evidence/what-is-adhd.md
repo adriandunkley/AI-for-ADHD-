@@ -1,5 +1,7 @@
 # What is ADHD?
 
+*By Adrian Dunkley*
+
 **Attention-deficit/hyperactivity disorder (ADHD)** is a neurodevelopmental condition. It involves a continuing pattern of inattention, hyperactivity and/or impulsivity that interferes with functioning or development. It begins in childhood and may persist into adulthood, even if the diagnosis is made later. [1][2][3]
 
 Having an occasional lapse in attention, losing keys or feeling restless is common. An assessment considers the frequency, persistence and impact of symptoms, evidence from more than one setting, childhood history and other possible explanations.

@@ -1,5 +1,7 @@
 # Visual guide
 
+*By Adrian Dunkley*
+
 These original diagrams explain the concepts using consistent colour, short labels and a plain-text equivalent. They do not depict medical measurements or diagnostic categories. The SVG files are scalable and include accessible titles and descriptions.
 
 - [Choose your starting point](choose-a-path.svg): get unstuck, understand ADHD, learn in a different way.

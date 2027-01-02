@@ -13,3 +13,5 @@ When editing or adding resources:
 - Keep links relative for internal files. Check links and example code before committing. Preserve existing license choices; do not select a license on the owner's behalf.
 
 See [task-support agent instructions](agents/AGENTS.md) for the separate example persona, and [privacy and safety](PRIVACY.md) for boundaries.
+
+<!-- Author: Adrian Dunkley -->

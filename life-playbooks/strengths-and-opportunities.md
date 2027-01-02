@@ -1,5 +1,7 @@
 # Strengths and opportunities
 
+*By Adrian Dunkley*
+
 **Goal:** help you notice what you do well and turn those strengths into meaningful outcomes without neglecting your needs.
 
 Individual experiences vary. Some people with ADHD describe creative thinking, intense interest in certain subjects, adaptability or a willingness to try new ideas. These are possible personal experiences, not diagnostic criteria, necessary traits or guarantees of success. A strength is useful in a specific context. The same pattern can create a cost if the setting changes.
@@ -23,6 +25,8 @@ flowchart LR
   C --> D["Add a guardrail"]
   D --> E["Test a useful outcome"]
 ```
+
+[<img src="../assets/diagram-credit.svg" width="600" alt="Adrian Dunkley · github.com/adriandunkley/AI-for-ADHD-"/>](https://github.com/adriandunkley/AI-for-ADHD-)
 
 Text version: Identify one personal strength from real experience, find the conditions in which it helps, protect competing commitments and test an outcome.
 

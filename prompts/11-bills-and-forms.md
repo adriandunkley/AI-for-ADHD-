@@ -13,3 +13,5 @@ Use with the [shared instructions](00-shared-instructions.md). Replace bracketed
 Utility bill, date unknown, source statement supplied. Confirm due date directly before planning a reminder.
 
 Check the source and output. If action or scheduling is unsupported, use the result manually.
+
+<!-- Author: Adrian Dunkley -->

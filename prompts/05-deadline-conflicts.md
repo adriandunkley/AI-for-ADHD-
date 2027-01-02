@@ -13,3 +13,5 @@ Use with the [shared instructions](00-shared-instructions.md). Replace bracketed
 Report due Thursday 4 p.m.; travel Wednesday afternoon. Draft Tuesday, subject to available time.
 
 Check the source and output. If action or scheduling is unsupported, use the result manually.
+
+<!-- Author: Adrian Dunkley -->

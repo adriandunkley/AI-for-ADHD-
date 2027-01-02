@@ -1,5 +1,7 @@
 # Try one tool
 
+*By Adrian Dunkley*
+
 Choose one small problem. Each tool below is an offline HTML prototype. GitHub normally shows the source code for HTML files; download the file (or the repository ZIP), then open it in your browser. No API key is needed. These examples collect no data, do not connect to AI platforms and do not store personal information between sessions.
 
 ## Find one tool

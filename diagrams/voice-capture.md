@@ -1,5 +1,7 @@
 # Voice capture
 
+*By Adrian Dunkley*
+
 ```mermaid
 flowchart TD
  A[Supplied transcript] --> B[Extract and label]
@@ -15,5 +17,7 @@ flowchart TD
  I -->|Yes| J[Act if permitted and verify]
  I -->|No| K[Keep as proposal]
 ```
+
+[<img src="../assets/diagram-credit.svg" width="600" alt="Adrian Dunkley · github.com/adriandunkley/AI-for-ADHD-"/>](https://github.com/adriandunkley/AI-for-ADHD-)
 
 Text alternative: Categorise the note, check actionable items and ask the user before saving or sending. Ideas remain separate from tasks.

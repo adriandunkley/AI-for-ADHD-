@@ -63,3 +63,5 @@ Checked 31 December 2026. Features may vary by account.
 - [Create and manage Projects — Anthropic](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects)
 - [Use Skills in Claude — Anthropic](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
 - [What are Artifacts and how do I use them? — Anthropic](https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them)
+
+<!-- Author: Adrian Dunkley -->

@@ -22,3 +22,5 @@ Use [agent-config.example.json](agent-config.example.json) as an illustrative de
 6. Verify destination records. Do not treat model output as proof.
 
 Follow the [approval checklist](approval-checklist.md). Review workplace and data handling policies before deployment.
+
+<!-- Author: Adrian Dunkley -->

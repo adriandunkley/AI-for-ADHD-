@@ -1,5 +1,7 @@
 # Pause and choose
 
+*By Adrian Dunkley*
+
 **When to use it:** When you want time to respond to a difficult message without escalating it.
 
 A reflection prompt is not therapy. If you are in distress or need clinical support, use an appropriate human support service.

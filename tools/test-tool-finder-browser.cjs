@@ -1,3 +1,4 @@
+// Author: Adrian Dunkley
 'use strict';
 const { chromium } = require('playwright');
 const { pathToFileURL } = require('node:url');

@@ -35,6 +35,8 @@ flowchart TD
     G --> C
 ```
 
+[<img src="../assets/diagram-credit.svg" width="600" alt="Adrian Dunkley · github.com/adriandunkley/AI-for-ADHD-"/>](https://github.com/adriandunkley/AI-for-ADHD-)
+
 Ask: **"Where was I? Give me only my next action."**
 
 Save your own state with [this small handoff template](templates/WORKFLOW-STATE.md). Copy it into a new chat after changing assistants or starting tomorrow. Do not assume the new conversation can recall the old one.
@@ -60,3 +62,5 @@ If the assistant fails a test, use shorter instructions, remove conflicting file
 - Do not let a planning prompt create external actions without confirmation. Verify the action and time zone in its destination.
 - Use a fictional example for initial testing. Keep a private note of your plan as a backup.
 - A useful plan is one you can start, not one with the most steps.
+
+<!-- Author: Adrian Dunkley -->

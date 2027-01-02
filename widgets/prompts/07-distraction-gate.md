@@ -1,5 +1,7 @@
 # Distraction gate
 
+*By Adrian Dunkley*
+
 **When to use it:** When a new thought interrupts what you were doing.
 
 Capture an idea without deciding whether to act on it today.

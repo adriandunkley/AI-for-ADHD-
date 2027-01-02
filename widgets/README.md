@@ -1,5 +1,7 @@
 # Build a personal AI widget
 
+*By Adrian Dunkley*
+
 A widget is a small tool you open when you need to do something. It should make one situation easier, without asking you to maintain another productivity system.
 
 **Try one first.** Open [Time Lab](demo/time-lab.html) locally to compare an estimate against elapsed time. It works without an AI account or internet connection. Download the HTML file and open it in a browser.

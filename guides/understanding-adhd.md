@@ -1,5 +1,7 @@
 # Understanding ADHD and where AI might help
 
+*By Adrian Dunkley*
+
 Attention-deficit/hyperactivity disorder (ADHD) is a neurodevelopmental disorder. It can involve ongoing difficulties regulating attention, activity or impulses and can interfere with daily life across different settings. Symptoms begin in childhood and may continue into adulthood. [NIMH and CDC](../SOURCES.md#adhd-clinical-context) provide clinical background.
 
 Some adults find it difficult to remember daily tasks, manage time, stay organised or finish projects. Experiences differ. A missed deadline does not establish that someone has ADHD. Healthcare professionals assess symptoms, history and other possible explanations.

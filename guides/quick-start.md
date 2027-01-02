@@ -1,5 +1,7 @@
 # Get started with one task
 
+*By Adrian Dunkley*
+
 You remember the report you need to write, but cannot see where to begin. Rather than ask AI to manage everything, start with one report.
 
 1. Pick a task that is important but safe to practise on.

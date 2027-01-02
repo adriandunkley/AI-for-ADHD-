@@ -1,5 +1,7 @@
 # Manage attention without managing another system
 
+*By Adrian Dunkley*
+
 Choose one tool when you need it. You do not need to complete the whole collection, track every moment of your day or explain your diagnosis to an AI assistant.
 
 ## What is getting in the way right now?

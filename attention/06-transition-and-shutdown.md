@@ -1,5 +1,7 @@
 # Transition and shutdown
 
+*By Adrian Dunkley*
+
 **Use when:** you are leaving one activity for another, ending a workday, leaving home, or pausing an unfinished project until tomorrow.
 
 **Outcome:** leave a clear record and move to the next commitment without inventing obligations.

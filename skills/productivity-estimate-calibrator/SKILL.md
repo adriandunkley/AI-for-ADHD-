@@ -37,3 +37,5 @@ Expected: flag that they require at least 90 minutes, before transition or buffe
 ## Source
 
 [Buehler, Griffin and Ross (1994), Exploring the planning fallacy](https://doi.org/10.1037/0022-3514.67.3.366). This is general research about task-duration prediction.
+
+<!-- Author: Adrian Dunkley -->

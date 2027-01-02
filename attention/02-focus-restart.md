@@ -1,5 +1,7 @@
 # Focus restart
 
+*By Adrian Dunkley*
+
 **Use when:** you have an intended outcome but feel stuck, avoid opening the work, or need to resume after a break.
 
 **Outcome:** one safe, observable action you can take now.

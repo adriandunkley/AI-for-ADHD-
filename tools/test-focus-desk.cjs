@@ -1,3 +1,4 @@
+// Author: Adrian Dunkley
 'use strict';
 // Minimal simulated-DOM smoke test; does not test browser rendering or notification delivery.
 const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');

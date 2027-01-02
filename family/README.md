@@ -1,5 +1,7 @@
 # For the people who love someone with ADHD
 
+*By Adrian Dunkley*
+
 If someone you love has ADHD, you may have seen them miss an appointment, lose track of an instruction or struggle to finish a task they care about. You may also be carrying responsibilities that are hard to share.
 
 You can help without taking over. Ask what they need, agree on one change, and keep room for their choices and your own boundaries.

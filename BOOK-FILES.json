@@ -1,0 +1,728 @@
+{
+  "author": "Adrian Dunkley",
+  "repository": "https://github.com/adriandunkley/AI-for-ADHD-",
+  "edition": "2027-01-02",
+  "base_revision": "54d6f73ecd4431ceb875fcf4acbba41ece4eafdf",
+  "files": {
+    ".github/pull_request_template.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "b55a54a07529232c5ab368901869a6cb517bcd7dc515cbeb4cb0ec6f5b23540b"
+    },
+    ".gitignore": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "58a3842957a496a4c524f776cc98deb2f5b33476"
+    },
+    "AGENTS.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "b2b9635c9314f0444f0519c36f427ba132c6016c93f6c66306ec7cbada8e210f"
+    },
+    "CONTRIBUTING.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "36eab91c63df9f7e972824e79a104fe13be4c07a10d8437a73193e814fb742e6"
+    },
+    "DESIGN.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "14aea8b451fd7372af4b27375e7f3fafcc54602d6f3ee94906543c2e2264c5ee"
+    },
+    "PRIVACY.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "95b87ee5623a680ce3b712183c2335ce80645e0de664f64c8ae75231659812c2"
+    },
+    "README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "f18d15eeca7bb63f7ecb958ce99ac86a94b67d53f4d1cb5b4e350f8e7022116a"
+    },
+    "SOURCES.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "2c64f6fca957926cb5714f7f69b796a66c244011"
+    },
+    "START-HERE.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "416c5a5814394ea3b6ef8ec898fb6907cb80e62ffc12b94e176bf99844e9281b"
+    },
+    "TESTING.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "0ad649d79fffe9b49380e269e6dce41c72bcb399f761e50864c39cc46b758e06"
+    },
+    "agents/AGENTS.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "dddd4c424aee1c40c37b5454c11152b36e55cb89132c7fa8af90ca85b7116110"
+    },
+    "agents/SETUP.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "069417bc7443a1806790477b73019d83cc880b257fd2491f049992f5729733ab"
+    },
+    "agents/agent-config.example.json": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "c9792450e9671b2248a840dccd8b9a3590fe6c49"
+    },
+    "agents/approval-checklist.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "507cb5df5d561893a2d565ee0618b4c99d855a7b3569f731269a03b6ea093461"
+    },
+    "assets/AI-for-ADHD-cover.png": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "3af9fe7338335faecc429631428fe1d34bfcde19"
+    },
+    "assets/visuals/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "8d05abe20c04e699f78d023ef7bd0c162b3b82f60ba6c1f2f91aed3dafac97be"
+    },
+    "assets/visuals/book-quest-preview.png": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "1cb3b0ce854c4642d705d2442c6d5c699fee863f"
+    },
+    "assets/visuals/choose-a-path.svg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "3b1d07dfd23f1a39303e5fc7e578ae202b1b29426eb8d26041890e070e0d61a5"
+    },
+    "assets/visuals/friction-to-action.svg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "f52f78efa9db341e5e142fdb28ef52b185e33470d09fc5cde9437c66222d49a6"
+    },
+    "assets/visuals/learning-loop.svg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "05900881f940402d1bfd3ea07566833eee27e65d7ba406a3565778d0a16db8e9"
+    },
+    "assets/visuals/life-impacts.svg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "23c8651110efa80a89b835b2bc80a7c432e1fe14313a884e8a98e0391dd43edd"
+    },
+    "assets/visuals/permission-loop.svg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "99aee4a129424ede7e9212a7239924c1820ac31095ac84b1ead08f53051aac05"
+    },
+    "assets/visuals/strengths-with-boundaries.svg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "196b80794516569979a2d894f9c83addc49b5cd1795177aac51a6635b2225697"
+    },
+    "assets/visuals/symptom-experiences.svg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "b48d692f9d40b06a0c7f355d2da133943f475369640ec8e7fcb7d2ce548796db"
+    },
+    "assets/visuals/time-lab-preview.png": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "384f019438ffcf36c1d3f2f210528195ca4e4661"
+    },
+    "assets/visuals/tool-finder-preview.png": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "22fac002c9bf4a3c43e49c12e0ba7aab806bbf6f"
+    },
+    "assets/visuals/work-home.svg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "1112174098e050e414bd4e5afbbd61890f261669c8043c44e2117fe22eef1c4a"
+    },
+    "attention/01-distraction-gate.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "34804b3a8f7f1a3d103c99820640541cd69d27bb3c1c64f58ec33143509b0338"
+    },
+    "attention/02-focus-restart.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "c17d31aac84048dd645658eee6645c1cccbb692083174368b0ce700bcffe1f3f"
+    },
+    "attention/03-deep-focus-boundaries.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "14b5f80b5e9f676c8cd864cb377fd2683ce657ba9b2454ea54338bcae663a460"
+    },
+    "attention/04-capacity-based-planning.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "d411f81c1537e2590db632c993b788b22094e0f950587fb270eaf9b3b897bc15"
+    },
+    "attention/05-break-and-return.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "fe4b79a9d667e5c1be7da1b20baf7fb0e2625589b9316481aa817891cd4e8ded"
+    },
+    "attention/06-transition-and-shutdown.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "2f05a5e8654bbf7ea23b6bf7105fdbd1836d6305698ca1edbed70194c9d4f1b0"
+    },
+    "attention/07-coworking-and-checkin.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "f6c2b6c9b4d2a0a61ad411143978c73a5d2905801f1a4ac520a2bd6560db97c3"
+    },
+    "attention/08-low-friction-learning.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "1b9736f04ee4b7fcb04454c09356fbd3354ebcbe84c232c936cddabb0ccfa753"
+    },
+    "attention/09-interruption-recovery.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "b2b55b55915885b9a84c374a7e2adbd47504e07a1b948d1f9cf7812f3931cba0"
+    },
+    "attention/10-notification-triage.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "11dd26cb780fc92c98c63cc37c9f5b9048f0d62d06a65d0d04ad775bf7c8ed43"
+    },
+    "attention/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "512ab5c50c9386f0a3e3063b65fa7d4a919b30875722f292ec31780ae052f0c9"
+    },
+    "communications/instagram-caption.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "6d8fc7b7b6240bb5c44c61aa80b8e3522ac8b3ac0b596bd743a1d7908c4e248d"
+    },
+    "communications/linkedin-post.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "19f92f2ec5cd35898f6b124d708ab45e95e4265578f97db72b76a4cdaf549756"
+    },
+    "diagrams/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "483c2defc957e359428f6b1f6ced06d12c5f66b953fd9a530f2488fa673c2fef"
+    },
+    "diagrams/deadline-review.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "6c48b296fc7a283a3e01e5d411dfcd56d1e81560a26e3c068b9facebaaa01376"
+    },
+    "diagrams/distraction-gate.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "bff15b2727edf7a5286bd1d89abe3954744a552970675773c0da5998ba484a52"
+    },
+    "diagrams/permission-boundary.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "d760e34ebe2a24bb29a8fac7a8e0b4d5a4c3a47cfee19d7daf42dde1e9582676"
+    },
+    "diagrams/voice-capture.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "43551da39d0373c1959a0861ca217ad5aecca123c2f1d58d6661e1a353984bb7"
+    },
+    "evidence/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "d6b0740fe5ccdae720f2da5ce582af0ba057bd4e2707b6b270851b8847547606"
+    },
+    "evidence/life-impacts.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "069e52a65c5f0af987a914aa1eb4d2300fff23becd4f465af95f83bd85b9a11b"
+    },
+    "evidence/research.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "8fd8f46e1ccd8e2b46bd4a70d333da1f854c04f5f2dbb686576440b7fe6ef5df"
+    },
+    "evidence/strengths.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "a8b789430f57f787b718159f60ec60f5ef69170857ab48da7882e05275011e50"
+    },
+    "evidence/support-map.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "63404c012ddf9af7b7191bb6f2cc320d0b8bee83029f369b93caff7348adf533"
+    },
+    "evidence/what-is-adhd.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "f1d51625fed909dcbb2edc7d0aa49d7d67afe67730f4301df8b1d77ce65cfb14"
+    },
+    "examples/synthetic-input.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "199db46c3b0c11d4b9523c28bf35bc1f5de8d31617a7f71416c385790bfbdbbb"
+    },
+    "examples/worked-example.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "d386ae271419579edb002397d7035c6de66538f9a6d109c69a6378a006070cc3"
+    },
+    "family/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "dc5fbf1b283ae7395405681b0a2ec437e67bf371053bcffccb4b96f3d23dabf6"
+    },
+    "family/ai-family-prompts.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "06e42c915fae3b4b9eb3df21ad090c731507697fa1b26544d5124eb236926060"
+    },
+    "family/children-and-teenagers.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "b19410270be38f89ed6b88722252131cc5ec68174ce610bbfc0e0963ea73e004"
+    },
+    "family/communication-and-repair.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "d6980df2744c97a0bc3574dae4f4c8727eff310bdf2c18c0240b41ba9ae84021"
+    },
+    "family/diagrams/conversation-repair.svg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "59fca68053f6c04a2ee96d88fbb78c1a1fc143600861bfe0160b2eed5c0ec8d7"
+    },
+    "family/diagrams/shared-routine.svg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "6bb59ba04888cb3d31fc3953ce58e1ec3d1e1999101d3a1ea1f2365f50009222"
+    },
+    "family/diagrams/support-with-consent.svg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "6063cb0bbd478b234066ebbe8d04ee70d6992f572c0f749dd84b931f534af2bb"
+    },
+    "family/handouts/01-Support-Without-Taking-Over.pdf": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "d35d3b78d69ec3a214fcda3005f39588ef6fa003"
+    },
+    "family/handouts/02-A-Routine-That-Fits-Your-Child.pdf": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "c4c0b22a261aaae17690202821734fc8cd219a91"
+    },
+    "family/handouts/03-Weekly-Family-Check-In.pdf": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "3675e8477af8339365b20e5aa1ee71587ad31271"
+    },
+    "family/handouts/04-When-Plans-Go-Wrong.pdf": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "9a9d87d03c6602282d3a17885099a0df5b753a79"
+    },
+    "family/handouts/Family-Support-Handouts.docx": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "9f77446b9423cc42fe2969ff8a3382ac6696fd50"
+    },
+    "family/handouts/Family-Support-Handouts.pdf": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "cfd3f9d0d887f6b243d15eeea9b3aad579bf506a"
+    },
+    "family/handouts/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "e0fa50fd62f5609922b3aaee97bd8ee1172ff29bd0ab02c870a831e555905c19"
+    },
+    "family/shared-routines.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "13dd5fced227199d0a8ac03180ed88991562676f74138fd6a8e5167ea5b71d3e"
+    },
+    "family/supporting-adults.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "3c49afe0fd3f605fd4c5106a13eccde9b36c10b516d6e5676f9648c07fa944c6"
+    },
+    "family/when-to-seek-support.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "1132a218388fc7360c969ef3f660844a28854c9abf5163896333018eb2fb08b2"
+    },
+    "guides/choose-an-ai-setup.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "b007a18b5565bb27e0a6bb449796b296e80f82349bc41b1e448ea0358bc3c030"
+    },
+    "guides/personal-trial.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "86afcc7ee918f13e429bfeb3a628e0f906e4b22e5a8dd88f4bfdc4a9405d1126"
+    },
+    "guides/quick-start.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "3dfdd8ed15ab4841ce4bf92db465ad45929c48c236576faa15880b5ba79fdd5d"
+    },
+    "guides/understanding-adhd.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "bfce9c406bbbf0b1a95e67d1742a0c8ef09bea7fa76f549c31247755b42e49ff"
+    },
+    "learning/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "1779a300a704f0876dae724419d7b863862a54b85e5f4e15ebe78fcfc35be8f1"
+    },
+    "learning/book-game.html": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "ad791ca75a266d8043b3ec491b8005e3e36e1c4e4be3a2fe19dcd955e07151e3"
+    },
+    "learning/book-to-game-prompts.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "797fc0d94e2fe10f73ee0cec25e58098d9e2298f51f76f5cbf18ab0d5abc5b49"
+    },
+    "learning/learning-at-home-and-work.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "873d3b4285ac37b15c27ae933d1f020371a3f68983674eb1754b5a57bc173d19"
+    },
+    "learning/notebooklm-audio.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "b4af220d7b5d76151bfb27d2fe323606037b237da76e8cfe85f7c9959d84dfe8"
+    },
+    "learning/test-book-game.cjs": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "3a9ed85330c4b3a4ef0f5c2ceef613450dde5614915b9b4be7626c13c7776de3"
+    },
+    "life-playbooks/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "e5768a102368395aa64834aec8d7e9d75b268df7d45fb2039ff85d5e9e2e61be"
+    },
+    "life-playbooks/employees-and-teams.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "0f880083d7300e09ddbbce81122112276eca51b038f9fb1bdeb017b2158fbe13"
+    },
+    "life-playbooks/entrepreneurship-and-leadership.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "93a925ddc649a43c9007b371909a6893cdb103d5601ba7cc2ac7ab6be9993b20"
+    },
+    "life-playbooks/family-and-household.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "9d678412239c727c57d703adac848d41993429338a5f7a5aba87b9602e2584f3"
+    },
+    "life-playbooks/school-and-study.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "003a48f516775c0a5d6a1331f49fba24099104329b782e7e5d2ee1a5d3bca55d"
+    },
+    "life-playbooks/strengths-and-opportunities.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "4649bf216b3b41561a8e87ec0170a866ab293c6d33518df013d241a44d42ec75"
+    },
+    "platforms/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "287f64b32b60fa498d7bbb6cc88802c9e63982e42c926ec9f20f55f34195cd86"
+    },
+    "platforms/chatgpt.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "c8ae7bf0a56062c795a46fa8f7154bfbf6657f7dee7eefb9b4a2dc145bda120a"
+    },
+    "platforms/claude.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "8acd29e1cda42e69cb61f64bbc9efcccd4e183b7916f94a008c54ea69d72c598"
+    },
+    "platforms/gemini.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "25ad0ef45e82f52c83c734d9e91e0eab9439ad799c261a38b0e65b92963a7ac3"
+    },
+    "platforms/portable-workflow.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "048bb6bd6718de9be5669ad158f0852298397aa57a1c814c4a441cb826557751"
+    },
+    "platforms/templates/AI-INSTRUCTIONS.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "880df713f2a3cf594d781b6adf06f2ab8b27abf8970936b377db97041d038337"
+    },
+    "platforms/templates/CHATGPT-PROJECT.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "5fd4afcc1b07831451681b14b7fc8b35da1935ff97ac4b4ad421d560a9bb55b7"
+    },
+    "platforms/templates/CLAUDE-PROJECT.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "e66aa0b6febcf1d089f097bfa9feb7469f4e3171c1165c10a9656ed86848c0e2"
+    },
+    "platforms/templates/GEMINI-SKILL.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "79a3358a5df4fdce5ce25f251137ca66dc2b99198bf2b6fb49023344c729ee9c"
+    },
+    "platforms/templates/WORKFLOW-STATE.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "fac88c99e707fc3538b9c616b45e8c2c69b76849fafd3a3a4badc3a8ba00c343"
+    },
+    "productivity/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "f5b0babe1b341cc4f3d466ef44d80c85a88053736426e3abd2df6fd308168da3"
+    },
+    "productivity/diagrams/harada-64-map.svg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "12657ee48de85da520cfd521eec9ebf8ede47f78ff5d6dbdd999763fc510b41c"
+    },
+    "productivity/diagrams/timebox-flow.svg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "e89f0366c43de7a4dbc39a37606d29e9997ebb793dc8fbe0cd4374f347647806"
+    },
+    "productivity/methods/01-harada-64.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "8af1fa8fc057e9a2e0e80b738a3409a39fe4c3d999442fe8d60969a591b62e6a"
+    },
+    "productivity/methods/02-timeboxing.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "c931c483eff3827b3d556900aaf81f6a17fabb6c9ff36e64e9435181b0d01b9d"
+    },
+    "productivity/methods/03-weekly-compass.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "20e610b70eb7723f6b52d4338e659c46fce488bca23199c8587d71997e70d5f8"
+    },
+    "productivity/methods/04-urgent-important.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "d899a9e2f6a4848e24d15b5a2aab92517e104b2f24e506220781deb8c896f333"
+    },
+    "productivity/methods/05-capture-clarify.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "b432346ddee420682ae43e6216243985d0a5bd93a62e2d3826e5500d784e3182"
+    },
+    "productivity/methods/06-if-then-plans.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "fe38b1c18ebb839c405a64bad761258dcfd36e644dae5c9c0b3d0a1cbf29db95"
+    },
+    "productivity/methods/07-task-breakdown.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "246a1ce91ab254d2916b0259e57259374d4c459d1c924ef0c2ea917ed6ba2575"
+    },
+    "productivity/methods/08-time-estimation.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "9cc63015d9ea8e1821819bae1fbdcc796111456efb311bbe7bdfed841f24bc6b"
+    },
+    "productivity/methods/09-capacity-budget.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "46e216f654077be107d47a85e93a48c033b1230b4065c43e81cae3c6650234a8"
+    },
+    "productivity/methods/10-decision-review.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "568447055f3deb66335fcbe57bc3e1ea0e7b3f905faba46218ef98b9688baa9c"
+    },
+    "productivity/methods/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "baf3d8abf45a44f7cae2529a092a73bc794d60fcae1e1299fdf3f662fc3dbc15"
+    },
+    "prompts/00-shared-instructions.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "c07f8f05180d07bac32943aa5b8e360702fcea18e035ed94a1ae775e8548bb23"
+    },
+    "prompts/01-start-a-task.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "f07f2f5477939235e0f2349624ee1dd14c721f18b0fb6f25599dec968ba99ae5"
+    },
+    "prompts/02-recurring-tasks.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "305ca1c10aa26b27450b04c301aac52c999149673d20faf5dd81b3ad0de335ab"
+    },
+    "prompts/03-reminders.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "9b6c56b68a9a060478610d940d057c0a41437b3a131845ea5beace495d828b91"
+    },
+    "prompts/04-calendar-review.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "0c0661dbdc1d038c28d29774b3e2057a255361840c7052024c720ed53b04e651"
+    },
+    "prompts/05-deadline-conflicts.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "cdb3ca882a702100a0d52e4bb3ddfe7bda6a44801ddda77fd1d41cc35d8779c9"
+    },
+    "prompts/06-voice-capture.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "dbe8da970885fce54b89b968ea58bd7a6701674cd51c20af03a127d816d168d8"
+    },
+    "prompts/07-checklists.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "ec2529e03820ee4b14a8ad1e310ec63424c742f11a09082ae56d4793c41e4f22"
+    },
+    "prompts/08-milestones.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "6a04e8663c097b2a9b4db60d1ed95afe4106fae1106f9b634aebb1e4e8a4817e"
+    },
+    "prompts/09-inbox-triage.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "a458255fe00cf82620bb3e0dd1d2a8955cf539228a3c8c98e29e6eaccebb3231"
+    },
+    "prompts/10-distraction-gate.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "ed88e6aeeaf4a3ede2ef17bdd637c5d3f2b1865ae34a171b9af51abcdd6b5753"
+    },
+    "prompts/11-bills-and-forms.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "8ba47177dcca5a23cbc50413606c8d3403ec66e0f18bde42a3865f8da30ad71f"
+    },
+    "skills/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "76fa9582f11a0d8ef4f758f04f2b5cde35fe2cbefbc86754b88ef25de93e4043"
+    },
+    "skills/attention-focus-start/SKILL.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "a829ecae20d43d0f4672324d64fa0bf2e0de5e8e90c049dda5150a7394c76445"
+    },
+    "skills/attention-learning/SKILL.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "8f04ee6903adfd1f85b56d099d0a7beada63558731445c9d4642d3999e47f3f8"
+    },
+    "skills/attention-protect-focus/SKILL.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "0efb08a672f83703f6a13b6fa8f53bf89cf1f375bba21b47bf73e7c79345b3dd"
+    },
+    "skills/attention-transitions/SKILL.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "2c587f0e24cb2830e3f568c258233a5fb59ca14f33ef8f1fb06b2f962eb24502"
+    },
+    "skills/daily-planning/SKILL.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "5b4ffb2d82f13f722dc63031359c3f642f04cb8fb46d0e986e6a6cf0903eeaca"
+    },
+    "skills/distraction-gate/SKILL.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "5cd6b2d46fc64d8667d2e3b68be157eee5a2abe70d7ff56b3de9a173d549e1da"
+    },
+    "skills/family-collaboration/SKILL.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "580736e084937dd7569aa0333f0fa31f01572d9573ebff3a1547afd2e3d9bdf5"
+    },
+    "skills/family-routine-support/SKILL.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "0d909bac56ed2c361eae2a361015860203485e449d65ae1ba903617d4be22e80"
+    },
+    "skills/productivity-action-starter/SKILL.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "255cd3dd833b91272c0abc9825b221c1846d870c072600ec9f8de7003c3af2f2"
+    },
+    "skills/productivity-estimate-calibrator/SKILL.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "1c4145c8ac963247c6e7da1df616e8e8d5ddaf885a19675313487bf699d7b6ea"
+    },
+    "skills/productivity-harada-64/SKILL.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "fae838ca7b4c4fa804885f0df5fb54eea9d08997bf7087183cf51d93f9841334"
+    },
+    "skills/productivity-task-triage/SKILL.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "bcfcc2facdefbd37a61a1a4e3269c15645d311f3066133aaab519b84b61165ec"
+    },
+    "skills/productivity-timebox-planner/SKILL.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "d2a8e296503d607cead36f44ca9c813aaf4db83275b9e69eb2eb3501725a9cfd"
+    },
+    "skills/productivity-weekly-compass/SKILL.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "43e5d2ff6d2c441c12877d67ddf3b85a031cc6f62de151ee4bf40ebc52c3728c"
+    },
+    "skills/voice-capture/SKILL.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "fa1be7a729bccabb184ab4a96c1094108b5df004d0a32eabf6711f93b77b325c"
+    },
+    "skills/weekly-review/SKILL.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "8aef3858ab277cdcb1bb860e79b27e277094834edcede9e3679172ee666344b0"
+    },
+    "templates/bills-register.csv": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "33f2e18594e99e73e1b132ea440aa8c268469baa"
+    },
+    "templates/capture-register.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "f06e6255649efae377c735e768502d35cc991d1ecedbff35cf536c8e0177584a"
+    },
+    "templates/reminder-plan.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "f7d62f2aa1b3d830720193eabe4363dab861219c5a2ac466f3de3def3735056a"
+    },
+    "templates/task-register.csv": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "4044132960fce6be4711600922340a7589cd0c45"
+    },
+    "templates/weekly-trial.csv": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "3ab634e572df91c94b47f4d297568fc24ec9f7a7"
+    },
+    "tools/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "d26de0b6e3ad3d345748769956181dad298c4bcd6adda413727663e67427444e"
+    },
+    "tools/choose-your-tool.html": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "b06670f6a0186c775a8b5a0f0e8af0d8c68e1a7b"
+    },
+    "tools/focus-desk.html": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "2b9f81277655437792ed311b27eae0f1fd9b58c130cd303a927486007e053a9c"
+    },
+    "tools/test-focus-desk.cjs": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "8eca71e2f3affd2a8859bbc9f2199af055e86f0436ca222d7068ad103551f837"
+    },
+    "tools/test-tool-finder-browser.cjs": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "5bf71549bdc75be1acc9c8d5feb04ccdf177c5bd2125a5c06757d83d7cb43fc1"
+    },
+    "widgets/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "616adeb90e47a0ed8871718b3d512a775cea50699d1952a77d1f607f0db6cbc0"
+    },
+    "widgets/demo/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "c64a6e04396599b070a200756a384ed2e16f9ed6e6658fa22e817379d63d90da"
+    },
+    "widgets/demo/test-time-lab-browser.cjs": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "462aa938937a4ac51258c3397947f78766473881b78b68b9a8cf91b75fe0939e"
+    },
+    "widgets/demo/test-time-lab.cjs": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "a7a70ffb67436dc78579148fb24c2d500197acaea8605499af5393a48e2a0b66"
+    },
+    "widgets/demo/time-lab.html": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "a4cf5f10c08455f128f424ff3ed309cd02c3aeff3ec274e11019673713bc5fb2"
+    },
+    "widgets/prompts/01-first-action.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "ddbb157ce3e42f18ef6b4a97065e8b0b505e878311b5521c2dc274cef9516008"
+    },
+    "widgets/prompts/02-time-estimator.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "c03f101647b99150cd75f1f1cd794b2d62c5d5a74c0195534f05f12ff61da81e"
+    },
+    "widgets/prompts/03-today-planner.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "0ecae7f47ef39bb8e26a828eb591b56917f550cdcc1fc857805625df44d1ed27"
+    },
+    "widgets/prompts/04-transition-card.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "1a9c691beab412ae43c3fb4baf4b699af6e61197ed805719b36f3d7f3748bc6d"
+    },
+    "widgets/prompts/05-pause-and-choose.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "5bfd3fd6340c4fa289d22a881544c85b751ce95a474742c4d094d2cf135d2476"
+    },
+    "widgets/prompts/06-inbox-decisions.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "db67476ee847c671d994552f672b70e9115b294ff0e71d5f2dd0b53c3a0d3ae8"
+    },
+    "widgets/prompts/07-distraction-gate.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "93faea4205902e328caa61c74a02fbf755086ec90df7c0d2439d5f751712eb77"
+    },
+    "widgets/prompts/08-family-routine.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "cb18aa7d60351ab75820e7afeeae0e13a8807e0971816fe71e9c1b1411e7f600"
+    },
+    "widgets/prompts/09-leadership-desk.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "b0fb8f64dc1e367a7527650a904154eafc188ee55a3a5dafc421f1e1896612d8"
+    },
+    "widgets/prompts/10-accountability-check.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "a5f7d1cbb458af351527f70ecb4540981c0f352399ee68cf40088b4aa0691933"
+    },
+    "widgets/prompts/11-idea-to-experiment.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "b2a06a00863427a09fe40393a986c1100dbf0e5cf67681c446b4b481ed452535"
+    },
+    "widgets/prompts/12-shutdown-card.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "9b6d6802647f34f9fbad3e987ca6172030df35a4a3460aa8806927ac90bfcba9"
+    },
+    "workflows/connected-review.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "03393ffa98e1cfdc2a95d05981c3af6dd3d6d50754a40c434c72d67002bda084"
+    },
+    "workflows/manual-daily.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "d4329f01a284c8602902c62959c16670d2567d6b3748d7fdd3ef9cb30368832a"
+    },
+    "workflows/scheduled-reminders.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "6fa60cb1a02f0a62352cedda66f0b74a6008b5734decef0c14db9e0f7bc1603d"
+    },
+    "workflows/voice-to-register.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "bf8afd3de2695cb29a1381636e7a705e56f6ef003a3f5528df493610809dfc4d"
+    },
+    "ATTRIBUTION.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "a8889020101489e2dc86ed03d97bfa3950cd5d487ecfe7ecfa0ae644dd437b6f"
+    },
+    "CITATION.cff": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "197b38b84a7eff449c2d98ff08ac2e58918464a7f22df3906e1694b592428f07"
+    },
+    "assets/diagram-credit.svg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "4a0e9aa0c8a9edf482baba91ce4176b3f9d0247085d0c487bd1c928342a10d3e"
+    },
+    "field-course/01-leave-a-note.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "5df4d4d60f0e16315c1ddb8406e748277fb27e706b2bc3b1782c8a71604537d2"
+    },
+    "field-course/02-find-your-place.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "d3487861a579e461da8df0c5fef15e4024e65ae4c4cc20f16f5528f393a8abc6"
+    },
+    "field-course/03-choose-help.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "77aeb421ba8b8b8a57cb75b5392709d4ce24cc94d63e64186c921507355636ff"
+    },
+    "field-course/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "a694cbecd7a9f55de09957a1cce7f1600623e1480a5d6d0f5fade8600bbbdf30"
+    },
+    "field-course/decision.svg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "766d0e0fc48d4561fea7692694436fae303256ca71fea66bacadf6bde0b718a8"
+    },
+    "field-course/household-worksheet.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "f28273c3d75b887c92df371373066e15fc163ad8f6f9fa5a014d9bf52c71ecce"
+    },
+    "verify_book.py": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "1be2e5e30f8d2b9455f133be423641c3105a23a433d6228cc86b16570cfabdb5"
+    }
+  }
+}

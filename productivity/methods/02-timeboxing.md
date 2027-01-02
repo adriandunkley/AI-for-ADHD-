@@ -1,5 +1,7 @@
 # Timeboxing: give one task a place in your day
 
+*By Adrian Dunkley*
+
 **Use this when:** there are more tasks than time, or work expands until another commitment is missed.
 
 Timeboxing assigns selected work to time intervals. In this adaptation, a box is a proposed boundary, not a demand that you finish at a fixed pace. A time block can be changed or stopped if the task, your needs or the circumstances change.

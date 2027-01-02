@@ -1,5 +1,7 @@
 # Notification triage
 
+*By Adrian Dunkley*
+
 **Use when:** messages, notifications and alerts compete for your attention. The purpose is to choose when to respond without overlooking consequential commitments.
 
 ## Copy this prompt

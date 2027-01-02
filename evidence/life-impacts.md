@@ -1,5 +1,7 @@
 # The everyday impacts of ADHD
 
+*By Adrian Dunkley*
+
 A deadline missed at work can lead to a difficult conversation at home. A form left unopened can become a late fee. An instruction heard in a noisy room may vanish before the person has a chance to write it down.
 
 ADHD is associated with difficulties across education, employment, relationships and health. These are risks and associations at the population level. They are not inevitable outcomes for every person. A 2024 umbrella review by French and colleagues synthesized 125 reviews and found risks across mental health, physical health and social circumstances. [1][2]

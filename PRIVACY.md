@@ -1,5 +1,7 @@
 # Privacy, permissions and safety
 
+*By Adrian Dunkley*
+
 Start with manual input, read-only access and draft output. AI can give plausible but wrong information. Overly broad agent permissions and instructions hidden in retrieved content can lead to damaging actions. See [NIST and OWASP](SOURCES.md#ai-reliability-and-safety).
 
 Share the minimum required: a due date, short description or redacted excerpt. Avoid passwords, full financial account identifiers, medical information, children's records and confidential work material. Check the provider's retention and data controls. Follow workplace policies.

@@ -1,5 +1,7 @@
 # Transition card
 
+*By Adrian Dunkley*
+
 **When to use it:** When switching between tasks takes planning.
 
 Try a simple handoff routine between study, home, travel and meetings.

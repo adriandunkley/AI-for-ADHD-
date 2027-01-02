@@ -1,5 +1,7 @@
 # Accountability check
 
+*By Adrian Dunkley*
+
 **When to use it:** When a gentle checkpoint might help you return to a task.
 
 Choose an accountability arrangement, rather than assuming someone is available or willing.

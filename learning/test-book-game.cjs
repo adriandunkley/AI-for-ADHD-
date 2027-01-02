@@ -1,3 +1,4 @@
+// Author: Adrian Dunkley
 'use strict';
 // Dependency-free simulated-DOM smoke test. This does not render or verify browser accessibility.
 const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),assert=require('node:assert/strict');

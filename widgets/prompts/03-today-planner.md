@@ -1,5 +1,7 @@
 # Today planner
 
+*By Adrian Dunkley*
+
 **When to use it:** When you have more planned work than available time.
 
 Confirm actual calendar facts, travel and prep time before making a daily plan.

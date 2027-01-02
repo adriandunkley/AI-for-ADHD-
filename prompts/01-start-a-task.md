@@ -13,3 +13,5 @@ Use with the [shared instructions](00-shared-instructions.md). Replace bracketed
 Open the report notes and write three provisional headings. Stop when those headings exist.
 
 Check the source and output. If action or scheduling is unsupported, use the result manually.
+
+<!-- Author: Adrian Dunkley -->

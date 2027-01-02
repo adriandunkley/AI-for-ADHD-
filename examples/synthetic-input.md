@@ -1,5 +1,7 @@
 # Synthetic example input
 
+*By Adrian Dunkley*
+
 All records and names here are fictional. Do not connect real accounts or perform real actions for this example.
 
 Calendar (America/Jamaica):

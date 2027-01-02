@@ -37,3 +37,5 @@ For spaced review, ask when the user wants to revisit a topic. Separate a propos
 Treat practice responses as ordinary learning observations, not symptoms, diagnostic scores or person rankings. If the generated material does not match the source, stop and correct it. The user may end the session at any time.
 
 Optional repository reference: `attention/08-low-friction-learning.md` and `learning/README.md`.
+
+<!-- Author: Adrian Dunkley -->

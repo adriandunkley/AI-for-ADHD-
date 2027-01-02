@@ -1,5 +1,7 @@
 # Time Lab: a working local example
 
+*By Adrian Dunkley*
+
 Open [time-lab.html](time-lab.html) by downloading the file and opening it in a browser. GitHub's source view does not run it automatically.
 
 1. Enter one task and your estimate.

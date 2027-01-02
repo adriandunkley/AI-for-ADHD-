@@ -1,5 +1,7 @@
 # Family and household
 
+*By Adrian Dunkley*
+
 **Goal:** build a fair, forgiving way to share responsibilities, keep promises and spend time together.
 
 A recurring household task can take more than one action. Buying groceries might involve checking supplies, agreeing on a budget, making a list, travelling and putting things away. If a shared plan hides those steps, one person may be left doing the planning as well as the task. Work out what each person needs with them.
@@ -13,6 +15,8 @@ flowchart TD
   C --> D["Use one visible shared list"]
   D --> E["Adjust together when life changes"]
 ```
+
+[<img src="../assets/diagram-credit.svg" width="600" alt="Adrian Dunkley · github.com/adriandunkley/AI-for-ADHD-"/>](https://github.com/adriandunkley/AI-for-ADHD-)
 
 Text version: Agree on the task, choose a willing owner, write the trigger and finish condition, use one visible list and adjust it when needed.
 

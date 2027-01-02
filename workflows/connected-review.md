@@ -1,5 +1,7 @@
 # Review recurring items and calendar risks
 
+*By Adrian Dunkley*
+
 Start with redacted data. Switch to a real connection only after agreeing scope.
 
 1. Name the account, date range and calendar or inbox label. Prefer read-only access.

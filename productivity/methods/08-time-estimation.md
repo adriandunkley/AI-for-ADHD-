@@ -1,5 +1,7 @@
 # Time estimation: use a range, then learn from what happened
 
+*By Adrian Dunkley*
+
 **Use when:** A day becomes overloaded because estimates regularly exclude preparation, interruptions, reviews, travel or the time needed to restart.
 
 **You need:** One upcoming task and, if available, the actual time spent on comparable tasks.

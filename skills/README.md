@@ -49,3 +49,5 @@ Choose a skill for a recurring problem. Each `SKILL.md` is a readable instructio
 Try one skill with a fictional example first. If there is no supported native skill feature, copy the file's instructions into a chat. Check all facts, dates, permissions and outputs. A skill cannot make a calendar change, send a reminder or run in the background just because it contains those words. Do not provide private information about yourself or others unless it is necessary and authorised.
 
 [Return to AI for ADHD](../README.md)
+
+<!-- Author: Adrian Dunkley -->

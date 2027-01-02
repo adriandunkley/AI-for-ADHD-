@@ -1,5 +1,7 @@
 # Harada 64: one goal, eight areas, 64 candidate actions
 
+*By Adrian Dunkley*
+
 **Use this when:** an important long-term goal feels too large to turn into work you can start.
 
 The Open Window 64 is one component of Takashi Harada's wider method. It arranges a central goal, eight supporting areas and eight actions or habits for each area. The full method also includes other self-development and review practices. This file offers an original, text-based AI adaptation. It does not reproduce the authors' workbook, present an official certification, or establish clinical benefit for ADHD.

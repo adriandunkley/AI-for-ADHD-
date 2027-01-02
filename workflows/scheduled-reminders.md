@@ -1,5 +1,7 @@
 # Scheduled review and reminders
 
+*By Adrian Dunkley*
+
 A scheduled assistant requires a real scheduling service.
 
 Use the [reminder plan](../templates/reminder-plan.md) to define permitted source, scope, trigger, time zone, frequency, quiet hours, output destination, stop control and fallback.

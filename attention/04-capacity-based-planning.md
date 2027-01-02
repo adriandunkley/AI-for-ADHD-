@@ -1,5 +1,7 @@
 # Capacity-based planning
 
+*By Adrian Dunkley*
+
 **Use when:** today's work exceeds the time or capacity you want to spend. Capacity here is your own description of what feels feasible, not an inferred health status or a biological score.
 
 ## Copy this prompt

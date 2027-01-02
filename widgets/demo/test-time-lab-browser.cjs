@@ -1,3 +1,4 @@
+// Author: Adrian Dunkley
 'use strict';
 const {chromium}=require('playwright');const fs=require('node:fs'),assert=require('node:assert/strict');
 const {pathToFileURL}=require('node:url');

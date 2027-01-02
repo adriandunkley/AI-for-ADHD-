@@ -1,5 +1,7 @@
 # Supporting an adult with ADHD
 
+*By Adrian Dunkley*
+
 A missed commitment may frustrate both people. It can be tempting to respond with another reminder, but the useful question is what happened between agreeing to the task and completing it.
 
 ## Start with consent

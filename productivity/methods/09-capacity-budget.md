@@ -1,5 +1,7 @@
 # Capacity budget: plan for the day you have
 
+*By Adrian Dunkley*
+
 **Use when:** Your to-do list is longer than your available time, or you need to balance work with family, study, care and rest.
 
 **You need:** Available working time, fixed commitments, personal needs and task estimates.

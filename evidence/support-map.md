@@ -1,5 +1,7 @@
 # Find one support that fits
 
+*By Adrian Dunkley*
+
 Pick something that happens often enough to matter. You do not need to change everything at once.
 
 This map connects difficulties that may affect someone with ADHD to ordinary organizational adjustments and optional AI adaptations. The clinical context comes from the [ADHD symptoms page](what-is-adhd.md), while the examples are proposed ways to work. They have not been shown to treat ADHD.
@@ -45,6 +47,8 @@ flowchart TD
     F -->|Yes| G["Keep it if you want"]
     F -->|No or uncertain| H["Adjust or stop"]
 ```
+
+[<img src="../assets/diagram-credit.svg" width="600" alt="Adrian Dunkley · github.com/adriandunkley/AI-for-ADHD-"/>](https://github.com/adriandunkley/AI-for-ADHD-)
 
 Text alternative: choose a recurring difficulty, define a useful outcome, decide whether to test an adjustment or ask for help, try the adjustment, then keep or change it based on your own experience.
 

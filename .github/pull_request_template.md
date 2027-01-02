@@ -10,3 +10,5 @@ What problem does this change address?
 - [ ] No secrets or personal records
 - [ ] Permissions and verification for agent actions
 - [ ] Text alternatives and manual fallback
+
+*By Adrian Dunkley*

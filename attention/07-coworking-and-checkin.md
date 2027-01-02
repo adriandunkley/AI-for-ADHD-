@@ -1,5 +1,7 @@
 # Co-working and check-ins
 
+*By Adrian Dunkley*
+
 **Use when:** you would like another person or a structured conversation to help you begin, stay oriented or return to a task. This is sometimes informally called body doubling. You decide whether it is useful.
 
 ## Copy this prompt

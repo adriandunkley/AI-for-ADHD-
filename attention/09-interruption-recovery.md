@@ -1,5 +1,7 @@
 # Recover interrupted work
 
+*By Adrian Dunkley*
+
 **Use when:** a conversation, call, urgent event or another task interrupted your train of thought and you need to reconstruct your work.
 
 ## Copy this prompt

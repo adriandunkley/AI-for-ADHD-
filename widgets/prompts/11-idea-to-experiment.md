@@ -1,5 +1,7 @@
 # Idea-to-experiment
 
+*By Adrian Dunkley*
+
 **When to use it:** When you have a burst of ideas worth preserving and testing.
 
 Creativity, energy or interest can be assets for some people. Check constraints before turning ideas into commitments.

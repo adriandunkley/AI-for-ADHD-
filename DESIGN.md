@@ -1,5 +1,7 @@
 # Design for attention and choice
 
+*By Adrian Dunkley*
+
 This project is for people who may find long instructions, interruptions or complicated interfaces difficult. There is no single ADHD design that works for everyone. Start with a person's preferences and let them change the tool.
 
 ## Design decisions

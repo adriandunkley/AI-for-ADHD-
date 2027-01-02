@@ -1,5 +1,7 @@
 # When a conversation goes wrong
 
+*By Adrian Dunkley*
+
 You can acknowledge the impact of a missed commitment without turning it into a judgement about a person's character. Choose a time when both people can talk safely and respectfully. If the discussion becomes heated, agree to pause and return at a time that works.
 
 ![A repair conversation moves from pause to naming the specific issue, listening to each other and agreeing one next action.](diagrams/conversation-repair.svg)

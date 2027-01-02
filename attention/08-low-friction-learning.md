@@ -1,5 +1,7 @@
 # Low-friction learning
 
+*By Adrian Dunkley*
+
 **Use when:** a chapter, lesson or report feels too big to begin, or you keep losing your place.
 
 **Outcome:** learn one meaningful chunk and check your understanding against a source.

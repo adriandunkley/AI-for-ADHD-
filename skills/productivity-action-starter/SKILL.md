@@ -34,3 +34,5 @@ Expected: ask what finished means and when due, propose opening the latest sourc
 ## Source
 
 [Gollwitzer (1999), Implementation intentions](https://doi.org/10.1037/0003-066X.54.7.493). Research on general goal pursuit does not establish the skill as an ADHD intervention.
+
+<!-- Author: Adrian Dunkley -->

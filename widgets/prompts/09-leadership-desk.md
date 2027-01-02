@@ -1,5 +1,7 @@
 # Leadership desk
 
+*By Adrian Dunkley*
+
 **When to use it:** When you lead a team and need to preserve clear decisions, commitments and capacity.
 
 Separate your authority from proposed delegation. Keep people's health information out of the workflow.

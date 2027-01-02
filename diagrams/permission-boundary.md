@@ -1,5 +1,7 @@
 # Permission boundary
 
+*By Adrian Dunkley*
+
 ```mermaid
 flowchart TD
  A[User request and permitted data] --> B[Check scope]
@@ -13,5 +15,7 @@ flowchart TD
  I --> J[Execute specific approved action]
  J --> K[Verify destination]
 ```
+
+[<img src="../assets/diagram-credit.svg" width="600" alt="Adrian Dunkley · github.com/adriandunkley/AI-for-ADHD-"/>](https://github.com/adriandunkley/AI-for-ADHD-)
 
 Text alternative: Draft by default; require actual tool support and permission before a write. Enforce permissions outside the model and verify results.

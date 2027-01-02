@@ -1,5 +1,7 @@
 # Urgent and important: choose what deserves today
 
+*By Adrian Dunkley*
+
 **Use when:** Everything feels like a priority, messages interrupt your work, or a growing list makes it hard to decide where to start.
 
 **You need:** A task list, real deadlines, available time and your current priorities.

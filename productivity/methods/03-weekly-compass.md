@@ -1,5 +1,7 @@
 # Weekly compass: a short review, then a realistic week
 
+*By Adrian Dunkley*
+
 **Use this when:** tasks keep carrying over from one day to the next, or your week begins without a clear priority.
 
 This is an original planning routine. It combines a review of actual commitments with a small set of proposed outcomes. A week with limited available time can have one outcome or none beyond essential commitments.

@@ -1,5 +1,7 @@
 # Worked example
 
+*By Adrian Dunkley*
+
 Using [synthetic-input.md](synthetic-input.md). This result illustrates a draft, not a successful automation.
 
 ## Now

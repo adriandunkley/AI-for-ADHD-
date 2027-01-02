@@ -36,3 +36,5 @@ The user can stop without giving a reason. Never infer effort, focus, completion
 Ask whether the action made starting easier and whether the tool added work. Do not convert task counts into a clinical score. If the approach creates friction, make it smaller or stop. Preserve commitments and never alter third-party records without permission.
 
 For the complete copy-ready routines, see the repository's `attention/02-focus-restart.md` and `attention/07-coworking-and-checkin.md` when supplied with this skill. They are optional references; the instructions above are sufficient on their own.
+
+<!-- Author: Adrian Dunkley -->

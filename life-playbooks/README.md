@@ -1,5 +1,7 @@
 # AI for life, work and the people you care about
 
+*By Adrian Dunkley*
+
 Start with the part of life where you want more room to breathe. Choose one of the playbooks below, and change the plan if it does not fit your life.
 
 ![Work and home connected by supportive routines](../assets/visuals/work-home.svg)
@@ -23,6 +25,8 @@ flowchart LR
   D -- No --> F["Change it or stop"]
   F --> A
 ```
+
+[<img src="../assets/diagram-credit.svg" width="600" alt="Adrian Dunkley · github.com/adriandunkley/AI-for-ADHD-"/>](https://github.com/adriandunkley/AI-for-ADHD-)
 
 Text version: Choose one challenge, design one small support, test it, review what happened, then keep, change or drop it.
 

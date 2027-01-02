@@ -13,3 +13,5 @@ Use with the [shared instructions](00-shared-instructions.md). Replace bracketed
 Action: draft reply about availability. Friday due date stated by sender, not independently verified.
 
 Check the source and output. If action or scheduling is unsupported, use the result manually.
+
+<!-- Author: Adrian Dunkley -->

@@ -13,3 +13,5 @@ Use with the [shared instructions](00-shared-instructions.md). Replace bracketed
 Outline Tuesday, draft Wednesday, review Thursday morning before afternoon deadline. Feasibility pending.
 
 Check the source and output. If action or scheduling is unsupported, use the result manually.
+
+<!-- Author: Adrian Dunkley -->

@@ -1,5 +1,7 @@
 # Time estimator
 
+*By Adrian Dunkley*
+
 **When to use it:** When you need better information about how long your tasks take.
 
 Compare your estimate and actual elapsed time privately. Treat one result as data, not proof of an ability or impairment.

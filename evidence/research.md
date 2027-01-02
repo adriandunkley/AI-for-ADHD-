@@ -1,5 +1,7 @@
 # Research and trusted information
 
+*By Adrian Dunkley*
+
 **Evidence checked: 31 December 2026.**
 
 Learn about the condition from health authorities and published research before evaluating claims about AI. This is a curated introduction, not a systematic review.

@@ -1,5 +1,7 @@
 # Learning missions for family and business
 
+*By Adrian Dunkley*
+
 Try one learning activity that meets a real need. Pick a topic, agree the ground rules and stop when someone has had enough. Each example below is fictional. You can adapt it to your own permitted notes.
 
 ## At home: read together, on your own terms

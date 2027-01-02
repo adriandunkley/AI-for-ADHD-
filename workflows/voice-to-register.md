@@ -1,5 +1,7 @@
 # Capture once, decide later
 
+*By Adrian Dunkley*
+
 1. Supply your own voice note or transcript. Only use other people's recordings with permission.
 2. Preserve a reference to the note. Transcription can misread names and dates.
 3. Sort tasks, ideas, meeting proposals, possible drafts and reference notes.

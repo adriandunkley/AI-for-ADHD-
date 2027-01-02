@@ -34,3 +34,5 @@ Expected: confirm the quote deadline, preserve pickup, choose a practical first 
 ## Further reading
 
 [Getting Things Done methodology](https://gettingthingsdone.com/what-is-gtd/) and [Columbia University Eisenhower Matrix](https://sps.columbia.edu/sites/default/files/2023-08/Eisenhower%20Matrix.pdf). This is an original combined workflow, not an official GTD tool or ADHD treatment.
+
+<!-- Author: Adrian Dunkley -->

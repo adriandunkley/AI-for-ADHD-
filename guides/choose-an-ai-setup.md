@@ -1,5 +1,7 @@
 # Pick the right setup
 
+*By Adrian Dunkley*
+
 A good first setup is one conversation and a task list.
 
 | Setup | Suitable for | What you check |

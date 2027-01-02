@@ -1,5 +1,7 @@
 # When a routine is not enough
 
+*By Adrian Dunkley*
+
 Sometimes the right next step is outside a productivity tool. ADHD may affect many parts of daily life, and families can also experience stress, conflicts or exhaustion. A person need not earn support by becoming more productive.
 
 Consider qualified healthcare or other professional support when difficulties persist, interfere with school, work or relationships, or when a family member is struggling to cope. NICE recommends asking families and carers about their own needs and considering appropriate support groups and assessment. [NICE NG87](https://www.nice.org.uk/guidance/ng87/chapter/recommendations#information-and-support).

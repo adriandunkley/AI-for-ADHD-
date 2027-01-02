@@ -1,5 +1,7 @@
 # Capture register
 
+*By Adrian Dunkley*
+
 Date:  
 Source: [minimal note reference]
 

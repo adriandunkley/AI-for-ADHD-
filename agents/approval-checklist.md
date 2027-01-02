@@ -20,3 +20,5 @@ Before any external action beyond drafting:
 | User stops automation | Disable if supported and verify state |
 
 Example: create one private "review outline" reminder at Thursday 10 a.m. in a confirmed time zone. Show details before approval. Verify the saved item. If unavailable, offer manual text.
+
+<!-- Author: Adrian Dunkley -->

@@ -1,5 +1,7 @@
 # Family routine
 
+*By Adrian Dunkley*
+
 **When to use it:** When shared tasks need a visible plan without one person managing everything.
 
 Each person chooses their own responsibilities and reminders. Avoid scoring children or adults against each other.

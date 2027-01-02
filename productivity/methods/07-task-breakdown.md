@@ -1,5 +1,7 @@
 # Task breakdown: make the next action visible
 
+*By Adrian Dunkley*
+
 **Use when:** A large, vague or emotionally demanding task feels impossible to start.
 
 **You need:** A task as you currently describe it, and any known deadline or constraints.

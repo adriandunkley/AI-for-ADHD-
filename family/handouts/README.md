@@ -1,5 +1,7 @@
 # Print or complete one family handout
 
+*By Adrian Dunkley*
+
 These four one-page handouts help families choose a small, realistic change at home. Use one page at a time, and adapt it to the people involved.
 
 ## Full pack

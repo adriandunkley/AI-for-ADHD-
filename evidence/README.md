@@ -1,5 +1,7 @@
 # Understanding ADHD
 
+*By Adrian Dunkley*
+
 ADHD can affect the person who has it, the people they love and the environments in which they learn and work. The experience differs from person to person. This section connects established research with practical ways to organise daily life, without treating productivity as a measure of someone's worth.
 
 **Choose the question that matters to you today.**

@@ -1,5 +1,7 @@
 # Deep focus with boundaries
 
+*By Adrian Dunkley*
+
 **Use when:** you want to spend concentrated time on interesting work and protect your other commitments. Some people describe becoming intensely absorbed in tasks; you do not need to experience this to use the tool.
 
 ## Copy this prompt

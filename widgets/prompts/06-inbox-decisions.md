@@ -1,5 +1,7 @@
 # Inbox decisions
 
+*By Adrian Dunkley*
+
 **When to use it:** When messages compete for attention and you cannot see what needs action.
 
 Work from a small, redacted batch first. Keep sensitive information out of a shared Artifact.

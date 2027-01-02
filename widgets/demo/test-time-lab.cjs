@@ -1,3 +1,4 @@
+// Author: Adrian Dunkley
 'use strict';
 // Deterministic model and simulated-DOM tests. Does not test actual browser layout.
 const fs=require('node:fs'), path=require('node:path'), vm=require('node:vm'), assert=require('node:assert/strict');

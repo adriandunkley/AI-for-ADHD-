@@ -11,3 +11,5 @@ Use only authorised sources. Do not assume connectors or continuous monitoring. 
 
 Minimise sensitive data. Tell me when critical dates, amounts or recipients need source verification.
 ```
+
+<!-- Author: Adrian Dunkley -->

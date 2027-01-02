@@ -1,5 +1,7 @@
 # Productivity methods
 
+*By Adrian Dunkley*
+
 Pick **one** method for what is happening right now. Open its file, copy the text block into your preferred AI assistant, and adjust the result.
 
 | I need help with... | Try |

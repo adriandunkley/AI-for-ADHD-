@@ -38,3 +38,5 @@ User: "Three proposals, a family event and school pickup."
 Expected: ask which proposals are truly due; protect the event and pickup; suggest limited proposal outcomes, feasible blocks, a buffer and a clear next action. If work cannot fit, surface the trade-off rather than eliminating family time.
 
 This is an original weekly-planning adaptation, not ADHD treatment.
+
+<!-- Author: Adrian Dunkley -->

@@ -1,5 +1,7 @@
 # Helping a child or teenager with ADHD
 
+*By Adrian Dunkley*
+
 A child may know what to do and still lose track of the steps. Keep directions brief, make the next action visible, and notice effort as well as completion. Adjust the approach to their age, communication needs, abilities and preferences.
 
 The CDC's [parent training and behavior-management guidance](https://www.cdc.gov/adhd/treatment/behavior-therapy.html) describes routines, reducing distractions, specific directions, shorter task steps and positive encouragement. NICE also recommends appropriate rules, predictable structure and positive contact with parents or carers. [NICE NG87](https://www.nice.org.uk/guidance/ng87/chapter/recommendations#information-and-support).

@@ -33,3 +33,5 @@ Expected: a non-overlapping schedule containing the invoice, an outline block, a
 ## Further reading
 
 [Marc Zao-Sanders, timeboxing in Harvard Business Review](https://hbr.org/2018/12/how-timeboxing-works-and-why-it-will-make-you-more-productive). This skill is a practical adaptation, not a clinically validated ADHD tool.
+
+<!-- Author: Adrian Dunkley -->

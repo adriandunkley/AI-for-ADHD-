@@ -1,5 +1,7 @@
 # First action
 
+*By Adrian Dunkley*
+
 **When to use it:** When a task feels too big, unclear or unpleasant to start.
 
 Use this to decide what you can physically do next. Avoid spending more time configuring the widget than doing the task.

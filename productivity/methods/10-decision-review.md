@@ -1,5 +1,7 @@
 # Decision review: protect time for deliberate choices
 
+*By Adrian Dunkley*
+
 **Use when:** A new idea, request or purchase competes with existing commitments, and you want a second look before deciding.
 
 **You need:** The proposed decision, your priorities, available resources and what happens if you wait.

@@ -1,5 +1,7 @@
 # School and study
 
+*By Adrian Dunkley*
+
 **Goal:** make the next learning action easier to start, and create a useful record of what you have learned.
 
 Students can be brilliant at understanding a topic and still have trouble starting an assignment, estimating the time needed or remembering what to submit. A tool should serve the student, not create another complex routine.
@@ -13,6 +15,8 @@ flowchart LR
   C --> D["Check against the source"]
   D --> E["Repeat the part that needs practice"]
 ```
+
+[<img src="../assets/diagram-credit.svg" width="600" alt="Adrian Dunkley · github.com/adriandunkley/AI-for-ADHD-"/>](https://github.com/adriandunkley/AI-for-ADHD-)
 
 Text version: Choose a goal, study a permitted source, try to recall it without looking, check the original and revisit the part you need to practise.
 

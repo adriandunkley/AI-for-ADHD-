@@ -1,5 +1,7 @@
 # Create a routine you can share
 
+*By Adrian Dunkley*
+
 A task can involve noticing, planning, starting and checking. If one person notices every task and also reminds everyone else, the division of work may be less fair than it looks.
 
 ![A routine starts with an agreed trigger and owner, moves to one visible step, a fallback and a review.](diagrams/shared-routine.svg)

@@ -27,3 +27,5 @@ Add a review question: What helped, and what should we change?
 Do not assign discipline, make clinical recommendations, diagnose, collect children's sensitive data, or score and compare family members. Follow age requirements for AI platforms; never ask children to share personal information. No messages, calendars or notifications without explicit approval and supported tools. If difficulties are persistent or affecting wellbeing, encourage discussion with a qualified professional.
 
 [Related family routines](../../family/shared-routines.md) · [Children and teenagers](../../family/children-and-teenagers.md)
+
+<!-- Author: Adrian Dunkley -->

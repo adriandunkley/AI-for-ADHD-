@@ -1,5 +1,7 @@
 # Decide whether a workflow helps
 
+*By Adrian Dunkley*
+
 Start with one workflow for a week, or a period you choose. Pick a specific outcome: begin a draft before the review, capture travel arrangements, or check a bill before its verified due date.
 
 Describe your usual process in one sentence. Record your approximate effort if useful. Use the [trial log](../templates/weekly-trial.csv).

@@ -1,5 +1,7 @@
 # Employees and teams
 
+*By Adrian Dunkley*
+
 **Goal:** make work instructions, priorities and handoffs clear without requiring people to disclose a diagnosis.
 
 Many working preferences are straightforward. A colleague may benefit from a written brief, protected focus time, a visible deadline, an agenda ahead of a meeting or a shorter checkpoint. Ask the person. Do not assume what will help or make a health judgement from their performance.
@@ -13,6 +15,8 @@ flowchart LR
   C --> D["Work and ask for help"]
   D --> E["Check and close"]
 ```
+
+[<img src="../assets/diagram-credit.svg" width="600" alt="Adrian Dunkley · github.com/adriandunkley/AI-for-ADHD-"/>](https://github.com/adriandunkley/AI-for-ADHD-)
 
 Text version: Define the result in writing, confirm inputs and ownership, agree on timing, complete the work and check it.
 

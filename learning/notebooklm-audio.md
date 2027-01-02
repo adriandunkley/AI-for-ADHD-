@@ -1,5 +1,7 @@
 # Listen to a book, report or lesson with NotebookLM
 
+*By Adrian Dunkley*
+
 If reading a long document is difficult today, an audio discussion can give you another route into the material. Listen to one topic, pause, and then check what you remember against the original source. You can read the source alongside the audio if that helps.
 
 Google's current Help centre describes this tool as **Gemini Notebook**; you may know it as **NotebookLM**. The names and interfaces can change. Start at [NotebookLM](https://notebooklm.google.com/) and use the product's Studio panel where available.
@@ -31,6 +33,8 @@ flowchart TD
  D --> E[Open source and check]
  E --> F[Save one question for later]
 ```
+
+[<img src="../assets/diagram-credit.svg" width="600" alt="Adrian Dunkley · github.com/adriandunkley/AI-for-ADHD-"/>](https://github.com/adriandunkley/AI-for-ADHD-)
 
 Official instructions: [Generate Audio Overview](https://support.google.com/gemininotebook/answer/16212820?hl=en). The Help page lists supported formats, language and length controls, download options, and interactive mode. Interactive mode is currently documented for English audio. Some ebook-sourced downloads are restricted by publishers; mobile features and account availability can differ.
 

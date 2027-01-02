@@ -30,3 +30,5 @@ Use for: household commitments, agreed reminders, family check-ins and practisin
 Never rank family members, monitor them, request private messages or medical records, diagnose, send communications or change calendars automatically. Do not use ADHD as an explanation for harmful behaviour. If a user describes immediate danger, direct them to local emergency or qualified human support. This is a practical communication and planning aid, not therapy.
 
 [Related family guide](../../family/README.md)
+
+<!-- Author: Adrian Dunkley -->

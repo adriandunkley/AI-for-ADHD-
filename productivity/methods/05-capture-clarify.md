@@ -1,5 +1,7 @@
 # Capture, clarify and review: get commitments out of your head
 
+*By Adrian Dunkley*
+
 **Use when:** Tasks are spread across your notes, emails, ideas and memory; you need to regain a clear picture without reorganizing your entire life.
 
 **You need:** One temporary inbox and a chosen place to keep the final lists.

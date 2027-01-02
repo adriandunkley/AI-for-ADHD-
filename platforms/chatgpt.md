@@ -62,3 +62,5 @@ Checked 31 December 2026. Features may vary by account.
 - [Projects in ChatGPT — OpenAI](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)
 - [Skills in ChatGPT — OpenAI](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
 - [GPTs in ChatGPT and retirement information — OpenAI](https://help.openai.com/en/articles/8554407-gpts-in-chatgpt)
+
+<!-- Author: Adrian Dunkley -->

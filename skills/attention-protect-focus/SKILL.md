@@ -40,3 +40,5 @@ Do not block websites, change notification settings, mute emergency alerts, send
 Allow the user to stop or switch at any time. If the tool itself causes distraction, shorten or drop it. Do not depict intense interest as an ADHD superpower or claim that these routines treat ADHD.
 
 Optional repository references: `attention/01-distraction-gate.md`, `03-deep-focus-boundaries.md` and `10-notification-triage.md`.
+
+<!-- Author: Adrian Dunkley -->

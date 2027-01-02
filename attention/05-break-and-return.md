@@ -1,5 +1,7 @@
 # Take a break and return
 
+*By Adrian Dunkley*
+
 **Use when:** you want to pause your work and make returning easier. There is no required duration or number of breaks.
 
 ## Copy this prompt

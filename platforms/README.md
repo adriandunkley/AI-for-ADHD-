@@ -18,6 +18,8 @@ flowchart LR
     E --> F["Keep, change, or stop"]
 ```
 
+[<img src="../assets/diagram-credit.svg" width="600" alt="Adrian Dunkley · github.com/adriandunkley/AI-for-ADHD-"/>](https://github.com/adriandunkley/AI-for-ADHD-)
+
 ## First five minutes
 
 1. Find one method that fits what is hard today in the [productivity toolkit](../productivity/) or [attention toolkit](../attention/).
@@ -49,3 +51,5 @@ Native product features can change by account, plan, region, device, or organisa
 Keep files free of passwords, private medical records, client names, bank details and other sensitive information. Draft before acting; review any proposed external action. This library supports planning and attention management; it does not diagnose ADHD or replace clinical care.
 
 **Documentation checked:** 31 December 2026. See the linked official product pages in each guide. No live account installation or compatibility test is claimed.
+
+<!-- Author: Adrian Dunkley -->

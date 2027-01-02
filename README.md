@@ -18,6 +18,16 @@ I hope you use it to embrace your best.
 
 ---
 
+## Table of contents
+
+[Find one tool](tools/README.md) · [Research and support](evidence/README.md) · [Plan your day](productivity/README.md) · [Family resources](family/README.md)
+
+### [Where did I leave off?](field-course/README.md)
+
+You had to stop halfway through a household task. Use a one-line note, check what changed or agree on help with someone you trust.
+
+[Worksheet](field-course/household-worksheet.md)
+
 ## Find your starting point
 
 ![Three starting paths: get unstuck, know yourself, or learn your way.](assets/visuals/choose-a-path.svg)
@@ -116,3 +126,7 @@ Use small, selected inputs or approved read-only access. Check dates, people, de
 ![Four-stage permission loop: read an approved source, prepare a draft, get user approval, verify the result.](assets/visuals/permission-loop.svg)
 
 The resources are practical productivity and learning experiments. They are not diagnosis, medical advice or clinically validated ADHD treatments. Speak with a qualified healthcare professional if you want help with assessment or treatment. Some examples are new and have not been tested with people with ADHD. See the [evidence and sources](SOURCES.md), [privacy and safeguards](PRIVACY.md), [visual guide](assets/visuals/README.md), [design principles](DESIGN.md), [testing notes](TESTING.md) and [contribution guidelines](CONTRIBUTING.md).
+
+## Citation and editions
+
+[Cite this book](CITATION.cff) · [Attribution and integrity checks](ATTRIBUTION.md) · [DUNKLEY book directory](https://github.com/caribbeanai/The-AI-Playbook/blob/main/BOOKS.md)

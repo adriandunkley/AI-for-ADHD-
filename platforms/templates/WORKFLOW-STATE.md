@@ -17,3 +17,5 @@ Fill only what is useful. Keep this file somewhere you control and paste it into
 - Check-in I will make myself:
 
 Please ask me if any item has changed. Start from the next visible action without recreating the whole plan. Do not assume an external reminder or action is set.
+
+<!-- Author: Adrian Dunkley -->

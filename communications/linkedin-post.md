@@ -1,5 +1,7 @@
 # AI for ADHD: LinkedIn post
 
+*By Adrian Dunkley*
+
 Use AI to help you remember.
 
 One of my favourite ways to use AI is a dedicated project where I talk through my day. My assistant separates what I say into tasks, ideas, meetings and emails. I check the list before confirming what goes into my calendar.

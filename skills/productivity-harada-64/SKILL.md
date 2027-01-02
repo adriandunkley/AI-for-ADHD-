@@ -38,3 +38,5 @@ Expected: an observable target, eight approved areas such as project scope, prac
 ## Source
 
 [Harada Education Research Institute: Open Window 64](https://harada-educate.jp/archives/media/2968/); [Harada Method book description](https://www.harvard.com/book/9798987258590).
+
+<!-- Author: Adrian Dunkley -->

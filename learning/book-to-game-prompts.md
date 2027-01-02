@@ -1,5 +1,7 @@
 # Turn reading material into a learning game
 
+*By Adrian Dunkley*
+
 Pick a chapter or small section first. A useful game asks you to remember an idea and check whether you understood it. It should take less work to start than reading the full source.
 
 Use your own material, a suitable open licence, or public-domain material. Provide your own notes from a book when its licence does not permit uploading or adapting the original. Do not copy or redistribute copyrighted passages without permission.

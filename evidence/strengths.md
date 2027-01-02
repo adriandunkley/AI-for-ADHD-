@@ -1,5 +1,7 @@
 # Recognize your strengths
 
+*By Adrian Dunkley*
+
 What activity brings out your best work? Think about an idea you developed, a problem you solved, a person you helped or an activity you returned to because it mattered to you.
 
 People with ADHD may have strengths they can put to use. They may also have substantial difficulties. Nobody needs to compensate for a disability by being extraordinary, and ADHD does not make someone a better or worse person.
@@ -43,6 +45,8 @@ flowchart LR
     D --> E["Check the result and the cost"]
     E --> F["Keep, adapt or stop"]
 ```
+
+[<img src="../assets/diagram-credit.svg" width="600" alt="Adrian Dunkley · github.com/adriandunkley/AI-for-ADHD-"/>](https://github.com/adriandunkley/AI-for-ADHD-)
 
 Text alternative: identify a specific strength, choose one task, agree a boundary, do the task, check the result and its cost, then decide whether to repeat the approach.
 

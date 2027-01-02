@@ -1,5 +1,7 @@
 # AI prompts for families
 
+*By Adrian Dunkley*
+
 **Use these together, if everyone is comfortable.** You can also use the prompts privately to prepare your own words, without entering someone else's sensitive information. They work in an ordinary chat in ChatGPT, Claude or Gemini. Ask for one result at a time.
 
 ## 1. Find out what help is welcome

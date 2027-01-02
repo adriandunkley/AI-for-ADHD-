@@ -1,5 +1,7 @@
 # Daily workflow without connected accounts
 
+*By Adrian Dunkley*
+
 Write a sentence about what must move today, when it is due and what time you have. Include competing commitments if needed.
 
 The assistant returns:

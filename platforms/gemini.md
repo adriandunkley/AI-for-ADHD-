@@ -60,3 +60,5 @@ Checked 31 December 2026. Features may vary by account.
 - [Transition from Gems to Skills — Google](https://support.google.com/gemini/answer/18560919?hl=en)
 - [Use Gems — Google](https://support.google.com/gemini/answer/15146780?hl=en)
 - [Create with Canvas — Google](https://support.google.com/gemini/answer/16047321?hl=en)
+
+<!-- Author: Adrian Dunkley -->

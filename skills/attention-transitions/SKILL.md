@@ -34,3 +34,5 @@ Respect third-party privacy. Draft hand-off messages rather than sending them un
 The user can adjust or stop the workflow. These are practical support experiments, not clinical recommendations.
 
 Optional repository references: `attention/04-capacity-based-planning.md`, `05-break-and-return.md`, `06-transition-and-shutdown.md` and `09-interruption-recovery.md`.
+
+<!-- Author: Adrian Dunkley -->

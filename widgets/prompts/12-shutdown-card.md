@@ -1,5 +1,7 @@
 # Shutdown card
 
+*By Adrian Dunkley*
+
 **When to use it:** When your day has ended but loose ends keep competing for attention.
 
 Use a short review that protects tomorrow without turning tonight into a planning session.

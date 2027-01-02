@@ -1,5 +1,7 @@
 # Testing and limitations
 
+*By Adrian Dunkley*
+
 **Release review: 31 December 2026.**
 
 This is a resource collection and prototype release, not a medical product. The following software and documentation checks are separate from any claim of clinical effectiveness.

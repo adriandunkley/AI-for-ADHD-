@@ -1,5 +1,7 @@
 # Entrepreneurship and leadership
 
+*By Adrian Dunkley*
+
 **Goal:** keep ideas alive while finishing the work that supports your business, colleagues and customers.
 
 An exciting new product idea may appear while you are preparing a proposal due tomorrow. Capture it. You can return to it after the promised work is complete. Preserve creative options without treating every one as a commitment.
@@ -15,6 +17,8 @@ flowchart TD
   E -- Yes --> F["Plan the next step"]
   E -- Unknown or no --> G["Revise or park"]
 ```
+
+[<img src="../assets/diagram-credit.svg" width="600" alt="Adrian Dunkley · github.com/adriandunkley/AI-for-ADHD-"/>](https://github.com/adriandunkley/AI-for-ADHD-)
 
 Text version: Capture an idea, check the problem, run a small test, protect existing commitments, then decide whether to continue, revise or park it.
 
